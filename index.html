@@ -173,10 +173,11 @@ section.alt{background:var(--bg-2)}
 .profiles{display:grid;gap:28px}
 .profile{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;align-items:start;padding-top:20px;border-top:1px solid var(--rule)}
 .profile img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:1px solid var(--rule)}
+.profile .mono{width:110px;height:110px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font-family:var(--display,serif);font-size:1.6rem;letter-spacing:.04em;color:var(--gilt)}
 .profile .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
 .profile h3 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
 .profile p{max-width:68ch}
-@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img{width:72px;height:72px}}
+@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img,.profile .mono{width:72px;height:72px}.profile .mono{font-size:1.1rem}}
 
 
 .partners{display:flex;flex-wrap:wrap;gap:10px}
@@ -340,6 +341,14 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
         <p>Scrittore, giornalista ed enogastronomo, firma i suoi libri come Patrice Avella. Nato in Borgogna da famiglia di origine italiana, dal 2015 vive a Scansano, in Maremma. È presidente di giuria del Premio Letterario Internazionale «Omaggio a Pasolini», che si svolge a Roma e a Parigi, e presidente internazionale del Premio «Il Canto di Dafne» di Carrara. Con il romanzo <i>Rome criminelle</i> ha vinto a Parigi il Prix Européen et Méditerranéen della Fondation Jean Monnet. Per Il Foglio Letterario ha pubblicato romanzi noir e saggi tra arte, cinema e cucina, tra cui <i>Modigliani, l'amore &amp; Paris</i>, <i>Il Piccolo Principe e le sue muse</i> e, con Gordiano Lupi, <i>Pier Paolo Pasolini. Il cinema, l'amore &amp; Roma</i>.</p>
       </div>
     </article>
+    <article class="profile" id="joan-josep-barcelo">
+      <div class="mono" aria-hidden="true">JJB</div>
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Giuria</span>
+        <h3><a href="https://www.wikipoesia.it/wiki/Joan_Josep_Barcel%C3%B3_i_Bau%C3%A7%C3%A0" rel="noopener">Joan Josep Barceló</a></h3>
+        <p>Poeta, nato a Palma di Maiorca nel 1953, dove vive. Ha studiato scienze umane e scientifiche nelle università di Barcellona, delle Baleari, di Madrid e di Londra. Scrive in catalano e in italiano, spesso traducendo da sé i propri versi, e ha pubblicato raccolte come <i>Nòmades</i> (2017), <i>Carn crua</i> (2018), <i>Suïcidi màfic</i> (2019), <i>De sang – Di sangue</i> (Il Convivio, 2018) e <i>Grembo</i> (Leonida, 2019). Con <i>Carn crua</i> ha vinto il Premi Bernat Vidal i Tomàs di Santanyí e con <i>Svalbard</i> il Premi Miquel Bauçà di Felanitx; in Italia ha ricevuto, tra gli altri, il primo premio per la poesia al Premio Thrinakìa di Catania. È presidente internazionale del Premio «Il Canto di Dafne».</p>
+      </div>
+    </article>
     <article class="profile" id="maddalena-baldini">
       <img src="foto/maddalena-baldini.jpg" width="300" height="300" alt="Maddalena Baldini" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
@@ -352,7 +361,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
   <div class="board">
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#patrizio-avella">Patrizio Avella</a></span></div>
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#maddalena-baldini">Maddalena Baldini</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n">Joan Josep Barcelo</span></div>
+    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#joan-josep-barcelo">Joan Josep Barceló</a></span></div>
     <div class="role"><span class="r">Giuria</span><span class="n">Gianfranco Bontempi</span></div>
     <div class="role"><span class="r">Giuria</span><span class="n">Isabella Garanzini</span></div>
     <div class="role"><span class="r">Giuria</span><span class="n">Mauro Montacchiesi</span></div>
