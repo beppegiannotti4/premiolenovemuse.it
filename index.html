@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Premio Intercontinentale di Arte Letteraria «Le Nove Muse» · Edizione 2026–27</title>
+<meta name="description" content="Premio letterario a tema libero per poesia e narrativa, inedite ed edite. Scadenza 30 marzo 2027, premiazione il 12 giugno 2027 all'Hotel Stendhal di Parma.">
+<meta property="og:title" content="Premio «Le Nove Muse» 2026–27">
+<meta property="og:description" content="Poesia e narrativa a tema libero. Scadenza 30 marzo 2027, premiazione a Parma il 12 giugno 2027.">
+<meta property="og:image" content="https://premiolenovemuse.it/locandina-2026-27.jpg">
+<meta property="og:url" content="https://premiolenovemuse.it/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+/* Layout: una sola pagina a fasce, come giuseppegiannotti.com; il fregio delle nove Muse apre, le quattro "sorgenti" sono il cuore. */
+html{scroll-behavior:smooth}
+:root{
+  --bg:#eef0f2; --bg-2:#e2e6ea; --fg:#1a1f2b; --fg-2:#545c69; --rule:#c5ccd5;
+  --accent:#27466f;      /* blu Ippocrene */
+  --accent-ink:#ffffff;
+  --gilt:#94702c;        /* alloro, per premi e date */
+  --draft:#8a5a12; --draft-bg:#f6ecd6;
+  --display:"Cormorant Garamond",Garamond,Georgia,serif;
+  --body:"EB Garamond",Garamond,Georgia,serif;
+  --inscr:"Cinzel","Trajan Pro",Georgia,serif;
+  --ui:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#13171e; --bg-2:#1b2029; --fg:#e7e5de; --fg-2:#a2a8b2; --rule:#333a46;
+  --accent:#8fb0dc; --accent-ink:#0f1520; --gilt:#d2ae67; --draft:#e9c27a; --draft-bg:#2c2416; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13171e; --bg-2:#1b2029; --fg:#e7e5de; --fg-2:#a2a8b2; --rule:#333a46;
+  --accent:#8fb0dc; --accent-ink:#0f1520; --gilt:#d2ae67; --draft:#e9c27a; --draft-bg:#2c2416; color-scheme:dark}
+
+*{box-sizing:border-box}
+img{max-width:100%;height:auto;display:block}
+[id]{scroll-margin-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1.15rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(2rem,4.5vw,2.8rem)}
+h3{font-size:1.55rem}
+p{margin:0}
+.eyebrow{font-family:var(--inscr);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gilt)}
+.ui{font-family:var(--ui);font-size:.85rem}
+.muted{color:var(--fg-2)}
+.ipotesi{font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.02em;color:var(--draft);background:var(--draft-bg);border-radius:3px;padding:1px 6px;white-space:nowrap;vertical-align:middle}
+
+/* barra bozza */
+.draftbar{background:var(--draft-bg);color:var(--draft);font-family:var(--ui);font-size:.82rem}
+.draftbar .wrap{padding-block:8px}
+
+/* testata */
+header.top{border-bottom:1px solid var(--rule);position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px;flex-wrap:wrap}
+.brand{font-family:var(--inscr);font-weight:600;letter-spacing:.14em;font-size:.95rem;color:var(--fg);text-decoration:none}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 18px;margin:0;padding:0}
+nav a{font-family:var(--ui);font-size:.82rem;color:var(--fg-2);text-decoration:none}
+nav a:hover{color:var(--accent)}
+
+/* hero */
+.hero .wrap{padding-block:56px 40px;display:grid;gap:28px}
+.frieze{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--inscr);font-size:.72rem;letter-spacing:.2em;color:var(--fg-2);text-transform:uppercase}
+.frieze span{padding:0 10px;border-left:1px solid var(--rule)}
+.frieze span:first-child{border-left:0;padding-left:0}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:500;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero .lede{max-width:60ch;font-size:1.25rem;color:var(--fg-2)}
+.hero-row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-end;justify-content:space-between;border-top:1px solid var(--rule);padding-top:24px}
+.countdown{display:flex;align-items:baseline;gap:12px}
+.countdown b{font-family:var(--display);font-size:3.6rem;font-weight:600;line-height:1;color:var(--gilt);font-variant-numeric:tabular-nums}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font-family:var(--ui);font-size:.9rem;font-weight:500;padding:11px 18px;border-radius:2px;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+
+section.band{border-top:1px solid var(--rule)}
+section.band>.wrap{padding-block:56px;display:grid;gap:32px}
+section.alt{background:var(--bg-2)}
+.head{display:grid;gap:10px;max-width:62ch}
+
+/* date */
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid var(--fg)}
+.date{padding:18px 18px 18px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px}
+.date time{font-family:var(--display);font-size:1.9rem;font-weight:600;color:var(--fg)}
+.date.key time{color:var(--gilt)}
+
+/* sorgenti */
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.src{border:1px solid var(--rule);background:var(--bg);padding:22px;display:grid;gap:10px;align-content:start}
+.src .letter{font-family:var(--inscr);font-size:2.4rem;line-height:1;color:var(--accent)}
+.src .what{font-family:var(--ui);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.src .myth{font-style:italic;color:var(--fg-2);font-size:1rem;border-top:1px solid var(--rule);padding-top:10px}
+.specials{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.special{display:grid;gap:4px;padding-left:16px;border-left:2px solid var(--gilt)}
+
+/* come partecipare */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;counter-reset:s}
+.step{display:grid;gap:8px;align-content:start}
+.step::before{counter-increment:s;content:"Passo " counter(s);font-family:var(--inscr);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gilt)}
+.copyrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:var(--ui);font-size:.85rem}
+.copyrow code{font-family:var(--ui);background:var(--bg-2);border:1px solid var(--rule);padding:4px 8px;word-break:break-all}
+.copyrow button{font-family:var(--ui);font-size:.78rem;border:1px solid var(--rule);background:transparent;color:var(--fg);padding:4px 10px;cursor:pointer}
+.note{font-size:1rem;color:var(--fg-2);max-width:70ch}
+
+/* cerimonia */
+.ceremony{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.ceremony .big{font-family:var(--display);font-size:clamp(2.2rem,5vw,3.4rem);font-weight:500;line-height:1.05}
+.ceremony .big em{color:var(--gilt)}
+.poster-img{border:1px solid var(--rule)}
+.poster{border:1px solid var(--rule);aspect-ratio:3/4;max-width:100%;display:grid;place-items:center;text-align:center;padding:24px;background:var(--bg-2)}
+@media (max-width:720px){.ceremony{grid-template-columns:1fr}}
+
+/* storia */
+.timeline{list-style:none;margin:0;padding:0;display:grid}
+.timeline li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--rule)}
+.timeline .y{font-family:var(--inscr);font-size:.9rem;letter-spacing:.1em;color:var(--gilt)}
+.timeline .city{font-family:var(--display);font-size:1.5rem;font-weight:600;display:block}
+@media (max-width:560px){.timeline li{grid-template-columns:1fr;gap:4px}}
+
+/* comitato */
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px 32px}
+.role{display:grid;gap:2px}
+.role .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.role .n{font-family:var(--display);font-size:1.35rem;font-weight:600}
+.role.lead .n{font-size:1.7rem}
+.jury{font-size:1.1rem}
+
+.partners{display:flex;flex-wrap:wrap;gap:10px}
+.partners span{font-family:var(--ui);font-size:.85rem;border:1px solid var(--rule);padding:6px 12px;border-radius:2px}
+
+.albo{border:1px dashed var(--rule);padding:28px;display:grid;gap:8px;text-align:left}
+
+/* contatti */
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.contact{display:grid;gap:4px}
+.contact .v{font-family:var(--ui);font-size:.95rem;word-break:break-all}
+
+footer{border-top:1px solid var(--rule)}
+footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:var(--ui);font-size:.8rem;color:var(--fg-2)}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .9s ease-out both}@keyframes rise{from{opacity:.0001;transform:translateY(8px)}}}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#top">LE NOVE MUSE</a>
+  <nav aria-label="Sezioni"><ul>
+    <li><a href="#date">Date</a></li>
+    <li><a href="#sezioni">Sezioni</a></li>
+    <li><a href="#partecipa">Partecipa</a></li>
+    <li><a href="#cerimonia">Cerimonia</a></li>
+    <li><a href="#storia">Storia</a></li>
+    <li><a href="#comitato">Comitato</a></li>
+    <li><a href="#albo">Albo d'oro</a></li>
+    <li><a href="#contatti">Contatti</a></li>
+  </ul></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div class="frieze" aria-label="Le nove Muse">
+    <span>Calliope</span><span>Clio</span><span>Erato</span><span>Euterpe</span><span>Melpomene</span><span>Polimnia</span><span>Tersicore</span><span>Talia</span><span>Urania</span>
+  </div>
+  <p class="eyebrow">Premio Intercontinentale di Arte Letteraria · Edizione 2026–27 · Parma</p>
+  <h1>Le Nove <em>Muse</em></h1>
+  <p class="lede">Poesia e narrativa, inedite ed edite, a tema libero. In italiano, nei dialetti e, per la poesia inedita, anche in inglese, spagnolo e francese. Ogni anno il premio cambia città: questa edizione si chiude a Parma, il 12 giugno 2027.</p>
+  <div class="hero-row">
+    <div class="countdown" aria-live="polite">
+      <b id="days">30.3</b>
+      <span class="ui muted" id="days-label">scadenza 30 marzo 2027</span>
+    </div>
+    <div class="ctas">
+      <a class="btn primary" href="#partecipa">Come partecipare</a>
+      <a class="btn ghost" href="bando-le-nove-muse-2026-27.pdf">Bando e scheda (PDF)</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="date"><div class="wrap">
+  <div class="head"><p class="eyebrow">Calendario</p><h2>Le date dell'edizione</h2></div>
+  <div class="dates">
+    <div class="date"><span class="ui muted">Bando</span><time>Aperto</time><span class="ui muted">tema libero, quattro sezioni</span></div>
+    <div class="date key"><span class="ui muted">Scadenza invii</span><time datetime="2027-03-30">30 marzo 2027</time><span class="ui muted">fa fede il timbro postale</span></div>
+    <div class="date"><span class="ui muted">Avviso ai vincitori</span><time>Primavera 2027</time><span class="ui muted">in tempo utile per la cerimonia</span></div>
+    <div class="date key"><span class="ui muted">Cerimonia di premiazione</span><time datetime="2027-06-12">12 giugno 2027</time><span class="ui muted">sabato, Hotel Stendhal, Parma</span></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="sezioni"><div class="wrap">
+  <div class="head"><p class="eyebrow">Regolamento</p><h2>Quattro sezioni, quattro sorgenti</h2>
+  <p class="muted">Ogni sezione porta il nome di un luogo sacro alle Muse. Tutte a tema libero, con una scheda di partecipazione per ciascuna sezione.</p></div>
+  <div class="sources">
+    <article class="src"><span class="letter">A</span><span class="what">Poesia inedita</span><h3>Monte Elicona</h3>
+      <p>Fino a tre liriche, in italiano, inglese, spagnolo, francese o in dialetto con traduzione. Due copie pinzate, una firmata con i dati dell'autore.</p>
+      <p class="myth">Il monte della Beozia dove le Muse avevano la loro dimora.</p></article>
+    <article class="src"><span class="letter">B</span><span class="what">Narrativa inedita</span><h3>Sorgente di Aganippe</h3>
+      <p>Un racconto o un saggio, in italiano o in dialetto con traduzione. Due copie fascicolate, una firmata con dati e recapiti.</p>
+      <p class="myth">La fonte ai piedi dell'Elicona: chi ne beveva riceveva l'ispirazione.</p></article>
+    <article class="src"><span class="letter">C</span><span class="what">Poesia edita</span><h3>Monte Parnaso</h3>
+      <p>Una copia del libro edito, in italiano o in dialetto, con la scheda di partecipazione compilata e firmata.</p>
+      <p class="myth">Il monte di Apollo e delle Muse, sopra Delfi.</p></article>
+    <article class="src"><span class="letter">D</span><span class="what">Narrativa edita e saggistica</span><h3>Fonte di Ippocrene</h3>
+      <p>Una copia dell'opera edita, in italiano o in dialetto, con la scheda compilata e firmata.</p>
+      <p class="myth">La sorgente nata da un colpo di zoccolo di Pegaso.</p></article>
+  </div>
+  <div class="specials">
+    <div class="special"><span class="eyebrow">Premio Giovani Autori</span><h3>In memoria di Gabriele Galloni</h3><p class="muted">Per gli autori sotto i diciotto anni, che indicano la data di nascita nella scheda.</p></div>
+    <div class="special"><span class="eyebrow">Premio Speciale Scuole</span><h3>In memoria dell'insegnante Laura Lazzerini</h3><p class="muted">Per le classi e gli istituti scolastici. Modalità e contatti presso la segreteria.</p></div>
+  </div>
+  <p class="note">Le opere possono aver già ottenuto riconoscimenti in altri premi, purché l'autore ne detenga i diritti. A discrezione della giuria sono conferiti anche Premi Speciali, Premi alla Carriera e Premi alla Cultura. Ai premiati vanno targhe e diplomi personalizzati.</p>
+</div></section>
+
+<section class="band" id="partecipa"><div class="wrap">
+  <div class="head"><p class="eyebrow">Partecipare</p><h2>Come si partecipa</h2></div>
+  <div class="steps">
+    <div class="step"><h3>Compila la scheda</h3><p>Una scheda per ogni sezione, firmata. Per gli autori minorenni serve la firma del tutore. Per le opere edite indica la casa editrice.</p>
+      <p class="ui"><a href="bando-le-nove-muse-2026-27.pdf">Scarica bando e scheda di partecipazione (PDF)</a></p></div>
+    <div class="step"><h3>Invia le opere entro il 30 marzo 2027</h3><p>Per posta, indicando sulla busta la sezione o le sezioni, a:<br>Sig.ra Gaia Greco, Viale XX Settembre 227, 54033 Avenza (MS).</p>
+      <p>Oppure per email:</p>
+      <div class="copyrow"><code id="mail-iscr">gaiags1966@libero.it</code><button type="button" data-copy="mail-iscr">Copia</button></div></div>
+    <div class="step"><h3>Contributo volontario</h3><p>20 € per sezione, per le spese organizzative, anche cumulativi per più sezioni. Chi non può contribuire partecipa comunque.</p>
+      <p class="ui muted">Bonifico intestato ad Associazione Culturalmente Toscana e Dintorni, causale «contributo volontario spese organizzative», oppure in contanti nel plico.</p>
+      <div class="copyrow"><code id="iban">IT74J0538724504000047292161</code><button type="button" data-copy="iban">Copia IBAN</button></div></div>
+  </div>
+  <p class="note">Le opere non vengono restituite: i libri sono donati a progetti culturali. La partecipazione implica l'accettazione del regolamento; i dati personali sono usati solo ai fini del concorso.</p>
+</div></section>
+
+<section class="band alt" id="cerimonia"><div class="wrap">
+  <div class="ceremony">
+    <div style="display:grid;gap:18px;min-width:0">
+      <p class="eyebrow">Premiazione</p>
+      <p class="big">Sabato <em>12 giugno 2027</em><br>Sala Impero, Hotel Stendhal<br>Parma</p>
+      <p class="ui muted">Via Bodoni 3, 43121 Parma · alla presenza delle Autorità, della Giuria e della stampa</p>
+      <p>I premi si consegnano solo durante la cerimonia, all'autore premiato o a un suo delegato. Non sono previste spedizioni.</p>
+    </div>
+    <a href="locandina-2026-27.jpg"><img class="poster-img" src="locandina-2026-27.jpg" width="1000" height="1414" alt="Locandina del Premio Le Nove Muse, edizione 2026–27" loading="lazy"></a>
+  </div>
+</div></section>
+
+<section class="band" id="storia"><div class="wrap">
+  <div class="head"><p class="eyebrow">Un premio itinerante</p><h2>Ogni edizione, una città</h2>
+  <p class="muted">Il premio nasce in Toscana dal Cenacolo Intercontinentale «Le Nove Muse» e dall'associazione «Culturalmente Toscana e Dintorni», con Marina Pratici presidente fin dalla prima edizione.</p></div>
+  <ol class="timeline">
+    <li><span class="y">2021</span><div><span class="city">Pisa</span>Prima edizione. Cerimonia il 22 maggio all'Auditorium «Rino Ricci».</div></li>
+    <li><span class="y">2022</span><div><span class="city">Mestre-Venezia</span>Cerimonia l'11 giugno al Centro Culturale Candiani. Premio per l'opera prima all'attrice Daniela Poggi.</div></li>
+    <li><span class="y">2023</span><div><span class="city">Napoli</span>Cerimonia il 10 giugno al Teatro Diana. Madrina Ottavia Piccolo, premio alla carriera a Gigi Marzullo.</div></li>
+    <li><span class="y">2026–27</span><div><span class="city">Parma</span>Sede all'Hotel Stendhal, giuria presieduta da Matteo Nerbi.</div></li>
+  </ol>
+</div></section>
+
+<section class="band alt" id="comitato"><div class="wrap">
+  <div class="head"><p class="eyebrow">Chi fa il premio</p><h2>Comitato e giuria</h2></div>
+  <div class="board">
+    <div class="role lead"><span class="r">Presidente del premio</span><span class="n">Marina Pratici</span></div>
+    <div class="role lead"><span class="r">Vicepresidente del premio</span><span class="n">Giuseppe Giannotti</span></div>
+    <div class="role lead"><span class="r">Presidente onorario</span><span class="n">Giacomo Bugliani</span></div>
+    <div class="role lead"><span class="r">Presidente di giuria</span><span class="n">Matteo Nerbi</span></div>
+  </div>
+  <div class="role"><span class="r">Giuria</span><p class="jury">Patrizio Avella, Maddalena Baldini, Joan Josep Barcelo, Gianfranco Bontempi, Isabella Garanzini, Mauro Montacchiesi, Marco Profili</p></div>
+  <div class="board">
+    <div class="role"><span class="r">Direzione segreteria</span><span class="n">Gaia Greco</span></div>
+    <div class="role"><span class="r">Direzione artistica</span><span class="n" style="font-size:1.1rem">Elisabetta Agresti, Giampiero Campese, Claudia Casadei, Filippo Papa</span></div>
+    <div class="role"><span class="r">Promozione e informazione</span><span class="n" style="font-size:1.1rem">Francesca Parrilla Campese, Edoardo Sisti</span></div>
+    <div class="role"><span class="r">Logistica</span><span class="n" style="font-size:1.1rem">Alessandra Casciari, Silvia Prota</span></div>
+  </div>
+  <div style="display:grid;gap:12px">
+    <p class="ui muted">Organizza l'Associazione «Culturalmente Toscana e Dintorni», con il patrocinio richiesto del Comune di Parma, in collaborazione con:</p>
+    <div class="partners"><span>Cenacolo Intercontinentale «Le Nove Muse»</span><span>Ciesart</span><span>International Academy</span><span>Union Mundial de poetas por la paz y la libertad</span><span>Pro Loco Città di Aulla</span><span>International Academy of Rome</span><span>WikiPoesia</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="albo"><div class="wrap">
+  <div class="head"><p class="eyebrow">Albo d'oro</p><h2>I premiati</h2></div>
+  <div class="albo"><h3>Edizione 2026–27</h3><p class="muted">I risultati saranno pubblicati qui dopo la cerimonia del 12 giugno 2027, con le motivazioni della giuria e le foto della premiazione.</p></div>
+</div></section>
+
+<section class="band alt" id="contatti"><div class="wrap">
+  <div class="head"><p class="eyebrow">Contatti</p><h2>Scrivere al premio</h2></div>
+  <div class="contacts">
+    <div class="contact"><span class="ui muted">Segreteria del premio · Gaia Greco</span><span class="v">gaiags1966@libero.it</span><span class="v">327 835 3041</span><span class="v">Viale XX Settembre 227, 54033 Avenza (MS)</span></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>Premio Intercontinentale di Arte Letteraria «Le Nove Muse» · Associazione Culturalmente Toscana e Dintorni</span>
+  <span><a href="privacy.html">Informativa privacy</a> · Nessun cookie di profilazione</span>
+</div></footer>
+
+<script>
+(function(){
+  var end=new Date('2027-03-30T23:59:59+02:00'), now=new Date();
+  var d=Math.ceil((end-now)/86400000), el=document.getElementById('days'), lb=document.getElementById('days-label');
+  if(d>1){el.textContent=d;lb.textContent='giorni alla scadenza del 30 marzo 2027';}
+  else if(d===1){el.textContent='1';lb.textContent='giorno alla scadenza';}
+  else{el.textContent='Chiuso';lb.textContent='invii terminati, appuntamento al 12 giugno 2027';}
+  document.querySelectorAll('[data-copy]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var t=document.getElementById(b.dataset.copy), txt=t.textContent, old=b.textContent;
+      function ok(){b.textContent='Copiato';setTimeout(function(){b.textContent=old},1600);}
+      function sel(){var r=document.createRange();r.selectNodeContents(t);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selezionato';setTimeout(function(){b.textContent=old},1600);}
+      try{navigator.clipboard.writeText(txt).then(ok,sel);}catch(e){sel();}
+    });
+  });
+})();
+</script>
+</body>
+</html>
