@@ -173,6 +173,10 @@ section.alt{background:var(--bg-2)}
 .profiles{display:grid;gap:28px}
 .profile{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;align-items:start;padding-top:20px;border-top:1px solid var(--rule)}
 .profile img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:1px solid var(--rule)}
+.awards{list-style:none;margin:4px 0 0;padding:0;display:grid;gap:6px;font-size:.95rem}
+.awards li{padding-left:18px;position:relative}
+.awards li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--gilt)}
+.awards b{font-weight:600}
 .profile .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
 .profile h3 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
 .profile p{max-width:68ch}
@@ -313,7 +317,15 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Vicepresidente del premio</span>
         <h3><a href="https://giuseppegiannotti.com/" rel="noopener">Giuseppe Giannotti</a></h3>
-        <p>Poeta, vive ad Aulla, in Lunigiana, dove fa il farmacista. La sua raccolta <i>La Costruzione di un'Immagine</i> (Edizioni Helicon, 2025) ha vinto il Premio Opera Prima alla Via dei Libri di Pontremoli e il secondo premio al Premio Pasolini-Parigi 2026. Nel 2026 ha ricevuto il Premio Eccellenza alla Carriera all'Omaggio a Pasolini di Roma. Conduce <i>Stregati</i>, programma di poesia su RadioElle Lunigiana e Lunigiana Web TV, ed è giurato di diversi premi letterari, tra cui «La Via dei Libri», di cui è vicepresidente di giuria.</p>
+        <p>Poeta, vive ad Aulla, in Lunigiana, dove fa il farmacista. La sua raccolta <i>La Costruzione di un'Immagine</i> (Edizioni Helicon, 2025) ha vinto il Premio Opera Prima alla Via dei Libri di Pontremoli. Conduce <i>Stregati</i>, programma di poesia su RadioElle Lunigiana e Lunigiana Web TV, ed è giurato di diversi premi letterari, tra cui «La Via dei Libri», di cui è vicepresidente di giuria.</p>
+        <ul class="awards">
+          <li><b>Premio Letterario Zeno 2026</b>, finalista per la poesia con <i>Le sottane nere</i>, tra i quindici autori scelti dalla giuria</li>
+          <li><b>Premio Internazionale di Letteratura Città di Como</b>, XIII edizione, selezionato per la poesia inedita (giuria presieduta da Andrea Vitali)</li>
+          <li><b>Premio Eccellenza alla Carriera</b> all'Omaggio a Pasolini, Roma 2026</li>
+          <li><b>Premio Pasolini-Parigi 2026</b>, secondo premio per <i>La Costruzione di un'Immagine</i></li>
+          <li><b>Premio Letterario Casentino</b>, 51ª edizione, primo premio «Storie di Montagna»</li>
+          <li><b>Premio Internazionale «Michelangelo Buonarroti»</b>, terzo premio 2026; <b>«Val di Magra – Roberto Micheloni»</b>, secondo premio 2026</li>
+        </ul>
       </div>
     </article>
     <article class="profile" id="giacomo-bugliani">
