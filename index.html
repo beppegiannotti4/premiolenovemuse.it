@@ -329,7 +329,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
         <button type="button" class="yt" data-id="eHpMb71A-c8" aria-label="Guarda il video promozionale dell'edizione 2022">
           <span class="yt-play" aria-hidden="true">▶</span>
           <span class="yt-t">Il video promozionale della 2ª edizione</span>
-          <span class="ui yt-n">Video di Anna Montella su YouTube. Cliccando, il video viene caricato da YouTube.</span>
+          <span class="ui yt-n">Video di Anna Montella su YouTube. Il video viene caricato da YouTube solo dopo il clic.</span>
         </button>
         <p class="ui muted credit"><a href="https://www.youtube.com/watch?v=eHpMb71A-c8" rel="noopener">Apri il video su YouTube</a></p>
       </div>
@@ -461,7 +461,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
 </div></footer>
 
 <script>
-document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f);});});
+document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+b.dataset.id+'?autoplay=1';f.title=b.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.replaceWith(f);});});
 (function(){
   var end=new Date('2027-03-30T23:59:59+02:00'), now=new Date();
   var d=Math.ceil((end-now)/86400000), el=document.getElementById('days'), lb=document.getElementById('days-label');
