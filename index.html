@@ -173,10 +173,11 @@ section.alt{background:var(--bg-2)}
 .profiles{display:grid;gap:28px}
 .profile{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;align-items:start;padding-top:20px;border-top:1px solid var(--rule)}
 .profile img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:1px solid var(--rule)}
+.profile .mono{width:110px;height:110px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font-size:1.6rem;letter-spacing:.04em;color:var(--gilt)}
 .profile .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
 .profile h3 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
 .profile p{max-width:68ch}
-@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img{width:72px;height:72px}}
+@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img,.profile .mono{width:72px;height:72px}.profile .mono{font-size:1.1rem}}
 
 
 .partners{display:flex;flex-wrap:wrap;gap:10px}
@@ -357,12 +358,20 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Axel Ruske</span>
       </div>
     </article>
+    <article class="profile" id="gianfranco-bontempi">
+      <div class="mono" aria-hidden="true">GB</div>
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Giuria</span>
+        <h3><a href="https://www.premioletterariolordbyrongolfodeipoeti.com/it/chi-siamo.html" rel="noopener">Gianfranco Bontempi</a></h3>
+        <p>Scrittore, docente di psicologia, psicoterapeuta e direttore socio-sanitario. È autore del <i>Manuale per l'esame di Stato di psicologia</i>, aggiornato in più edizioni fino al 2026, e di <i>Caducità. La bellezza nella ferita</i> (2021). Siede nella giuria del Premio Letterario Internazionale «Lord Byron Porto Venere Golfo dei Poeti», del Premio «Sandomenichino» di Massa e del «Canto di Dafne».</p>
+      </div>
+    </article>
   </div>
   <div class="board">
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#patrizio-avella">Patrizio Avella</a></span></div>
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#maddalena-baldini">Maddalena Baldini</a></span></div>
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#joan-josep-barcelo">Joan Josep Barceló</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n">Gianfranco Bontempi</span></div>
+    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#gianfranco-bontempi">Gianfranco Bontempi</a></span></div>
     <div class="role"><span class="r">Giuria</span><span class="n">Isabella Garanzini</span></div>
     <div class="role"><span class="r">Giuria</span><span class="n">Mauro Montacchiesi</span></div>
     <div class="role"><span class="r">Giuria</span><span class="n">Marco Profili</span></div>
