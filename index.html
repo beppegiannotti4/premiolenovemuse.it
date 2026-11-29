@@ -140,6 +140,13 @@ section.alt{background:var(--bg-2)}
 .ed-gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 8px;font-family:var(--ui);font-size:.75rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
 .edition.next .ed-head h3{color:var(--accent)}
 .credit{font-size:.75rem;margin:0}
+.ed-intl{grid-column:1/-1;display:grid;gap:10px;margin-top:8px}
+.ed-intl .eyebrow{margin:0}
+.intl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;align-items:start}
+.intl-grid figure{margin:0;display:grid;gap:6px}
+.intl-grid img{width:100%;height:auto;display:block;border-radius:4px}
+.intl-grid figcaption{font-family:var(--ui);font-size:.75rem;color:var(--fg-2)}
+@media (max-width:720px){.intl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .ed-video{grid-column:1/-1;max-width:720px;display:grid;gap:8px}
 .yt{all:unset;box-sizing:border-box;cursor:pointer;width:100%;aspect-ratio:16/9;max-height:520px;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;padding:16px;border-radius:4px;color:#fff;background:radial-gradient(circle at 50% 40%,#2e4f7d,#101826)}
 .yt:focus-visible{outline:2px solid var(--gilt);outline-offset:3px}
@@ -341,6 +348,15 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
         <figure><img src="foto/storia/napoli-voci-dal-mondo.jpg" width="1116" height="744" alt="Marina Pratici sul palco per la sezione Voci dal mondo" loading="lazy"><figcaption>«Voci dal mondo», autori stranieri</figcaption></figure>
         <figure><img src="foto/storia/napoli-pratici.jpg" width="1116" height="744" alt="Marina Pratici al microfono durante la premiazione" loading="lazy"><figcaption>Marina Pratici durante la premiazione</figcaption></figure>
       </div>
+      <div class="ed-intl">
+        <p class="eyebrow">Il taglio del nastro e gli artisti internazionali</p>
+        <div class="intl-grid">
+          <figure><img src="foto/storia/napoli-nastro.jpg" width="507" height="394" alt="Marina Pratici taglia il nastro tricolore davanti al roll-up del premio" loading="lazy"><figcaption>Il taglio del nastro</figcaption></figure>
+          <figure><img src="foto/storia/napoli-pizarro.jpg" width="900" height="899" alt="Collage: Cristina Pizarro, Portogallo, premiata per Voci dal mondo" loading="lazy"><figcaption>Cristina Pizarro, Portogallo</figcaption></figure>
+          <figure><img src="foto/storia/napoli-sekulic.jpg" width="900" height="899" alt="Collage: Maja Herman Sekulić, Belgrado, con la targa del premio" loading="lazy"><figcaption>Maja Herman Sekulić, Serbia</figcaption></figure>
+          <figure><img src="foto/storia/napoli-paredes.jpg" width="900" height="1169" alt="Collage: Verónica Paredes, consulente internazionale, il palco tricolore e la platea del Teatro Diana" loading="lazy"><figcaption>Verónica Paredes, Ecuador, consulente internazionale</figcaption></figure>
+        </div>
+      </div>
     </article>
 
     <article class="edition next">
@@ -351,7 +367,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       </div>
     </article>
   </div>
-  <p class="ui muted credit">Foto dalla pagina Facebook ufficiale del premio.</p>
+  <p class="ui muted credit">Foto dalla pagina Facebook ufficiale del premio e dall'archivio del comitato.</p>
 </div></section>
 
 <section class="band alt" id="comitato"><div class="wrap">
