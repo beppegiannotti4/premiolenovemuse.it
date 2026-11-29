@@ -131,6 +131,14 @@ section.alt{background:var(--bg-2)}
 .role .n a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
 .role .n a:hover{color:var(--accent)}
 .jury{font-size:1.1rem}
+.profiles{display:grid;gap:28px}
+.profile{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;align-items:start;padding-top:20px;border-top:1px solid var(--rule)}
+.profile img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:1px solid var(--rule)}
+.profile .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.profile h3 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
+.profile p{max-width:68ch}
+@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img{width:72px;height:72px}}
+
 
 .partners{display:flex;flex-wrap:wrap;gap:10px}
 .partners span{font-family:var(--ui);font-size:.85rem;border:1px solid var(--rule);padding:6px 12px;border-radius:2px}
@@ -258,10 +266,20 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
 <section class="band alt" id="comitato"><div class="wrap">
   <div class="head"><p class="eyebrow">Chi fa il premio</p><h2>Comitato e giuria</h2></div>
   <div class="board">
-    <div class="role lead"><span class="r">Presidente del premio</span><span class="n"><a href="https://www.facebook.com/marina.pratici" rel="noopener">Marina Pratici</a></span></div>
+    <div class="role lead"><span class="r">Presidente del premio</span><span class="n"><a href="#marina-pratici">Marina Pratici</a></span></div>
     <div class="role lead"><span class="r">Vicepresidente del premio</span><span class="n"><a href="https://giuseppegiannotti.com/">Giuseppe Giannotti</a></span></div>
     <div class="role lead"><span class="r">Presidente onorario</span><span class="n">Giacomo Bugliani</span></div>
     <div class="role lead"><span class="r">Presidente di giuria</span><span class="n">Matteo Nerbi</span></div>
+  </div>
+  <div class="profiles">
+    <article class="profile" id="marina-pratici">
+      <img src="foto/marina-pratici.jpg" width="246" height="245" alt="Marina Pratici" loading="lazy">
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Presidente del premio</span>
+        <h3><a href="https://marinapratici.weebly.com/" rel="noopener">Marina Pratici</a></h3>
+        <p>Nata a Viareggio nel 1961, è docente, critica letteraria, saggista e poeta. Presiede il Cenacolo Intercontinentale «Le Nove Muse» e ha fondato e presiede diversi premi letterari internazionali. È presidente onoraria dell'Union Mundial de Poetas por la Paz y la Libertad e dirige quattro collane per le Edizioni Helicon di Arezzo, tra cui «Le Organze» per la poesia. Ha pubblicato diciotto raccolte di poesia, un romanzo e diversi saggi. Ha ricevuto la medaglia del Senato della Repubblica ed è Commendatore dell'Ordine al Merito della Repubblica Italiana.</p>
+      </div>
+    </article>
   </div>
   <div class="role"><span class="r">Giuria</span><p class="jury">Patrizio Avella, Maddalena Baldini, Joan Josep Barcelo, Gianfranco Bontempi, Isabella Garanzini, Mauro Montacchiesi, Marco Profili</p></div>
   <div class="board">
