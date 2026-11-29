@@ -121,6 +121,26 @@ section.alt{background:var(--bg-2)}
 .timeline .y{font-family:var(--inscr);font-size:.9rem;letter-spacing:.1em;color:var(--gilt)}
 .timeline .city{font-family:var(--display);font-size:1.5rem;font-weight:600;display:block}
 @media (max-width:560px){.timeline li{grid-template-columns:1fr;gap:4px}}
+.muse-note{border-left:3px solid var(--gilt);padding:4px 0 4px 20px;max-width:70ch;display:grid;gap:8px}
+.muse-note p{margin:0}
+.editions{display:grid;gap:0}
+.edition{display:grid;grid-template-columns:230px minmax(0,1fr);gap:12px 32px;padding:32px 0;border-top:1px solid var(--rule)}
+.ed-head{display:grid;gap:4px;align-content:start}
+.ed-head .y{font-family:var(--inscr);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gilt)}
+.ed-head h3{font-size:2.4rem}
+.ed-body{display:grid;gap:14px;max-width:68ch}
+.ed-body p{margin:0}
+.ed-facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:0;font-size:.98rem}
+.ed-facts dt{font-family:var(--ui);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-2);padding-top:4px}
+.ed-facts dd{margin:0}
+.ed-gallery{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:10px;margin-top:8px}
+.ed-gallery figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:var(--bg-2)}
+.ed-gallery figure.wide{grid-row:span 2}
+.ed-gallery img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:3/2}
+.ed-gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 8px;font-family:var(--ui);font-size:.75rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.edition.next .ed-head h3{color:var(--accent)}
+.credit{font-size:.75rem;margin:0}
+@media (max-width:720px){.edition{grid-template-columns:1fr}.ed-facts{grid-template-columns:1fr;gap:2px}.ed-facts dd{margin-bottom:8px}.ed-gallery{grid-template-columns:1fr}.ed-gallery figure.wide{grid-row:auto}}
 
 /* comitato */
 .board{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px 32px}
@@ -253,14 +273,62 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
 </div></section>
 
 <section class="band" id="storia"><div class="wrap">
-  <div class="head"><p class="eyebrow">Un premio itinerante</p><h2>Ogni edizione, una città</h2>
-  <p class="muted">Il premio nasce in Toscana dal Cenacolo Intercontinentale «Le Nove Muse» e dall'associazione «Culturalmente Toscana e Dintorni», con Marina Pratici presidente fin dalla prima edizione.</p></div>
-  <ol class="timeline">
-    <li><span class="y">2021</span><div><span class="city">Pisa</span>Prima edizione. Cerimonia il 22 maggio all'Auditorium «Rino Ricci».</div></li>
-    <li><span class="y">2022</span><div><span class="city">Mestre-Venezia</span>Cerimonia l'11 giugno al Centro Culturale Candiani. Premio per l'opera prima all'attrice Daniela Poggi.</div></li>
-    <li><span class="y">2023</span><div><span class="city">Napoli</span>Cerimonia il 10 giugno al Teatro Diana. Madrina Ottavia Piccolo, premio alla carriera a Gigi Marzullo.</div></li>
-    <li><span class="y">2026–27</span><div><span class="city">Parma</span>Sede all'Hotel Stendhal, giuria presieduta da Matteo Nerbi.</div></li>
-  </ol>
+  <div class="head"><p class="eyebrow">Cronistoria</p><h2>Ogni edizione, una città</h2>
+  <p class="muted">Il premio nasce in Toscana dal Cenacolo Intercontinentale «Le Nove Muse» e dall'associazione «Culturalmente Toscana e Dintorni», con Marina Pratici presidente fin dalla prima edizione. Da allora ha portato le sue cerimonie a Pisa, Mestre-Venezia, Napoli e ora a Parma.</p></div>
+
+  <aside class="muse-note">
+    <p class="eyebrow">Perché «Le Nove Muse»</p>
+    <p>Figlie di Zeus e di Mnemosine, la Memoria, le nove Muse presiedono ciascuna una forma del pensiero: Clio la storia, Calliope l'epica, Erato la poesia d'amore, Euterpe la lirica e la musica, Melpomene la tragedia, Talia la commedia, Tersicore la danza, Polimnia l'oratoria, Urania l'astronomia. Le quattro sezioni del premio portano i nomi dei loro luoghi sacri: il Monte Elicona, la Sorgente di Aganippe, il Monte Parnaso e la Fonte di Ippocrene, fatta sgorgare dallo zoccolo di Pegaso. Il tema è libero, come libera è l'arte.</p>
+  </aside>
+
+  <div class="editions">
+    <article class="edition">
+      <div class="ed-head"><span class="y">2021 · prima edizione</span><h3>Pisa</h3><span class="ui muted">Auditorium «Rino Ricci», Camera di commercio</span></div>
+      <div class="ed-body">
+        <p>La prima cerimonia era fissata per il 22 maggio 2021, ma le norme anti-Covid non permisero di tenerla in presenza: i premi furono spediti ai vincitori e i diplomi inviati per posta elettronica. Già dal primo anno, accanto alle quattro sezioni, il premio apre agli autori stranieri con «Autori del mondo» e ai giovanissimi con «Le voci del futuro».</p>
+        <dl class="ed-facts">
+          <dt>Premi alla carriera</dt><dd>Annella Prisco, Giovanni Ronzoni</dd>
+          <dt>Primi classificati</dt><dd>Devid Bracaloni (poesia inedita), Lorenzo Oggero (narrativa inedita), Giorgio Fusco (poesia edita), Massimo Pinto (narrativa edita e saggistica), Sofia Skleida (Autori del mondo)</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="edition">
+      <div class="ed-head"><span class="y">2022</span><h3>Mestre-Venezia</h3><span class="ui muted">Centro Culturale Candiani, 11 giugno 2022</span></div>
+      <div class="ed-body">
+        <p>La prima cerimonia in presenza, nei mesi della Biennale Arte di Venezia. Presidente internazionale Hafez Haidar, giuria presieduta da Isabella Sordi. Ai vincitori delle sezioni inedite, la pubblicazione gratuita dell'opera. Il premio «Opera Prima» all'attrice e scrittrice Daniela Poggi è stato poi consegnato a Collodi da Marina Pratici e dalla direttrice artistica Rita Innocenti.</p>
+        <dl class="ed-facts">
+          <dt>Premio alla carriera</dt><dd>Ottavia Piccolo</dd>
+          <dt>Primi classificati</dt><dd>Alessandro Inghilterra (poesia inedita), Maria Noemi Raitano (narrativa inedita), Franco Donatini (poesia edita), Bruno Scapini (narrativa edita e saggistica)</dd>
+          <dt>Giovani autori</dt><dd>Premio in memoria di Gabriele Galloni, alla classe IV D con «Poesia per la Pace»</dd>
+        </dl>
+      </div>
+    </article>
+
+    <article class="edition">
+      <div class="ed-head"><span class="y">2023</span><h3>Napoli</h3><span class="ui muted">Teatro Diana, 10 giugno 2023</span></div>
+      <div class="ed-body">
+        <p>Sul palcoscenico del Teatro Diana, nell'anno dei suoi novant'anni, con il patrocinio della Regione Campania e del Comune di Napoli. Madrina Ottavia Piccolo, giuria presieduta da Annella Prisco. La cerimonia ha alternato premiazioni e spettacolo: il violino di Ciro Formisano, la voce di Simone Lorenzini, la performance di Joan Josep Barceló e Filippo Papa, la danza di Körper, Centro Nazionale di Produzione della Danza. Uno dei momenti più intensi, il premio speciale in memoria dell'insegnante Laura Lazzerini, madre della presidente.</p>
+        <dl class="ed-facts">
+          <dt>Premio alla carriera</dt><dd>Gigi Marzullo</dd>
+        </dl>
+      </div>
+      <div class="ed-gallery">
+        <figure class="wide"><img src="foto/storia/napoli-palco.jpg" width="1116" height="744" alt="Premiati sul palco del Teatro Diana davanti allo schermo del premio Le Nove Muse" loading="lazy"><figcaption>La sezione A, poesia inedita «Monte Elicona»</figcaption></figure>
+        <figure><img src="foto/storia/napoli-voci-dal-mondo.jpg" width="1116" height="744" alt="Marina Pratici sul palco per la sezione Voci dal mondo" loading="lazy"><figcaption>«Voci dal mondo», autori stranieri</figcaption></figure>
+        <figure><img src="foto/storia/napoli-pratici.jpg" width="1116" height="744" alt="Marina Pratici al microfono durante la premiazione" loading="lazy"><figcaption>Marina Pratici durante la premiazione</figcaption></figure>
+      </div>
+    </article>
+
+    <article class="edition next">
+      <div class="ed-head"><span class="y">2026–27 · in corso</span><h3>Parma</h3><span class="ui muted">Sala Impero, Hotel Stendhal, 12 giugno 2027</span></div>
+      <div class="ed-body">
+        <p>«Dopo Venezia, Napoli, Pisa, una nuova magnifica città è pronta ad accoglierci»: la sede di Parma è stata annunciata il 23 ottobre 2026. Giuria presieduta da Matteo Nerbi, scadenza degli invii il 30 marzo 2027. Pochi giorni dopo l'annuncio, il 4 novembre 2026, la presidente Marina Pratici è stata nominata Commendatore dell'Ordine al Merito della Repubblica Italiana.</p>
+        <p><a href="#partecipa">Come partecipare</a></p>
+      </div>
+    </article>
+  </div>
+  <p class="ui muted credit">Foto dalla pagina Facebook ufficiale del premio.</p>
 </div></section>
 
 <section class="band alt" id="comitato"><div class="wrap">
