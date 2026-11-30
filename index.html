@@ -178,10 +178,11 @@ section.alt{background:var(--bg-2)}
 .profiles{display:grid;gap:28px}
 .profile{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;align-items:start;padding-top:20px;border-top:1px solid var(--rule)}
 .profile img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:1px solid var(--rule)}
+.profile .mono{width:110px;height:110px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font-size:1.6rem;letter-spacing:.04em;color:var(--gilt)}
 .profile .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
 .profile h3 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
 .profile p{max-width:68ch}
-@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img{width:72px;height:72px}}
+@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img,.profile .mono{width:72px;height:72px}.profile .mono{font-size:1.1rem}}
 
 
 .partners{display:flex;flex-wrap:wrap;gap:10px}
@@ -392,6 +393,54 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
         <p>Nata a Milano nel 1995, è psicologa, formatrice, scrittrice e poetessa. Laureata in Psicologia all'Università Cattolica di Milano, con un master in giornalismo alla RCS Academy del Corriere della Sera, oggi esercita come psicologa, insegna Psicologia pratica e organizza eventi sul legame tra arte, letteratura e salute mentale. Nel 2025 ha pubblicato la silloge <i>Amigdala, aurore e radici</i> (Edizioni La Gru), un viaggio nell'inconscio. Ha vinto il primo premio all'«Ossi di Seppia» 2025 con la poesia inedita <i>Notte fonda</i>, al Premio Letterario Casentino 2025 per la narrativa inedita e al Premio Kanaga 2026 per la saggistica. Nel 2026 ha ricevuto una menzione d'onore al Premio Lorenzo Montano di Anterem Edizioni con la silloge inedita <i>Piccola Ombra e il Dasein</i> ed è stata finalista al Premio Internazionale Léopold Sédar Senghor.</p>
       </div>
     </article>
+    <article class="profile" id="mauro-montacchiesi">
+      <img src="foto/mauro-montacchiesi.jpg" width="300" height="300" alt="Mauro Montacchiesi" loading="lazy">
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Giuria</span>
+        <h3><a href="https://www.accademia-asf.it/snc_premi_speciali_bio.php?id_socio=124" rel="noopener">Mauro Montacchiesi</a></h3>
+        <p>Poeta, scrittore, saggista e recensore, nato a Roma nel 1956. Ha iniziato a scrivere nel 2007, in italiano e anche in romanesco, e da allora ha pubblicato circa novanta libri, che traduce lui stesso in spagnolo, francese, inglese e tedesco. Tra le prime opere ci sono <i>È la voce del cuore</i> (Montedit, 2008), <i>Il diorama del mio labirinto</i> (Carta e Penna, 2008), <i>Quando l'anima parla</i> (Aletti, 2009), <i>Tetralogia</i> (Stravagario, 2009), <i>Labirintismo</i> e <i>L'Oasi</i> (2010), <i>Opus de Hominibus</i> e <i>Venere luminosa</i> (2011), fino alla raccolta di saggi <i>De Arte Atque Litteris</i>. Ha ottenuto la medaglia di bronzo al Premio Firenze per <i>Labirintismo</i>, la Grande Medaglia Aurea al Premio Internazionale «Villa Bernocchi», la Targa al Premio «Montefiore» e il Premio alla Carriera al Premio Nazionale «Città di San Giorgio a Cremano»; in tutto ha ricevuto sedici premi alla carriera. È presidente o membro di numerose giurie. È accademico ad honorem dell'Accademia delle Arti e delle Scienze Filosofiche di Bari, membro onorario dell'Accademia Giuseppe Gioachino Belli di Roma, ordinario dell'Accademia Tiberina e accademico delle Accademie Internazionali «Giacomo Leopardi», «Il Convivio» e «Francesco Petrarca». Suoi testi compaiono nell'<i>Atlante Letterario Italiano</i> e in diverse enciclopedie e antologie di poeti contemporanei.</p>
+      </div>
+    </article>
+    <article class="profile" id="marco-profili">
+      <div class="mono" aria-hidden="true">MP</div>
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Giuria</span>
+        <h3>Marco Profili</h3>
+        <p>Presidente della Pro Loco Città di Aulla, ha ideato con Marina Pratici il Premio Letterario «Centurione» di Aulla, di cui è presidente. È la voce delle cerimonie di molti premi del territorio: conduce le premiazioni del «Canto di Dafne», del «Juan Montalvo» e del Premio Città di Pontremoli «La Via dei Libri».</p>
+      </div>
+    </article>
+    <article class="profile" id="gaia-greco">
+      <img src="foto/gaia-greco.jpg" width="300" height="300" alt="Dott.ssa Gaia Greco" loading="lazy">
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Direzione segreteria</span>
+        <h3>Dott.ssa Gaia Greco</h3>
+        <p>Di Carrara, operatrice culturale, dirige la segreteria di diversi premi letterari internazionali: oltre a «Le Nove Muse», l'«Omaggio a Pasolini» di Roma e Parigi, il «Canto di Dafne» e il «Juan Montalvo». Conduce le cerimonie di premiazione insieme a Marco Profili. È presidente dell'associazione Culturalmente Toscana e Dintorni.</p>
+      </div>
+    </article>
+    <article class="profile" id="elisabetta-agresti">
+      <div class="mono" aria-hidden="true">EA</div>
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Direzione artistica</span>
+        <h3>Elisabetta Agresti</h3>
+        <p>Fa parte della direzione artistica dei premi ideati da Marina Pratici, con l'«Omaggio a Pasolini», il «Canto di Dafne» e il «Juan Montalvo».</p>
+      </div>
+    </article>
+    <article class="profile" id="giampiero-campese">
+      <img src="foto/giampiero-campese.jpg" width="300" height="300" alt="Giampiero Campese" loading="lazy">
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Direzione artistica</span>
+        <h3>Giampiero Campese</h3>
+        <p>Cantante lirico, accompagna con la sua voce le cerimonie di premiazione dei premi ideati da Marina Pratici. Nel luglio 2025 è stato ospite speciale della serata finale del Premio Città di Pontremoli «La Via dei Libri», in piazza della Repubblica, insieme alla Corale Santa Cecilia e al violinista Claudio Galazzo. Nel 2026 ha curato i contributi musicali dell'«Omaggio a Pasolini», sia alla cerimonia di aprile a Roma sia a quella di ottobre a Parigi, a Montmartre.</p>
+      </div>
+    </article>
+    <article class="profile" id="claudia-casadei">
+      <img src="foto/claudia-casadei.jpg" width="300" height="300" alt="Claudia Casadei" loading="lazy">
+      <div style="display:grid;gap:6px;min-width:0">
+        <span class="r">Direzione artistica</span>
+        <h3>Claudia Casadei</h3>
+        <p>Nata ad Ancona nel 1964, è stata insegnante di inglese nella scuola primaria, paroliera e ideatrice di progetti televisivi e pubblicitari, e ha fondato «La Scatola Magica», centro multidisciplinare per bambini nelle Marche. Scrittrice di fantasy e steampunk, ha esordito nel 2018 con <i>Maik – Iridi di fuoco</i> (Edizioni Helicon), presentato al Salone del Libro di Torino e al Pisa Book Festival, primo volume di una trilogia proseguita con <i>Maik – La caccia è aperta</i> e conclusa nel 2022 con <i>Maik – Gli eredi dell'Universo</i>. Il suo libro più recente è <i>Emma Haast – Il risveglio del Grande Predatore</i>, primo di una dilogia. Nel 2026 <i>Maik – Iridi di fuoco</i> è stato selezionato per Casa Sanremo, durante il Festival. Dal 2023 cura la direzione artistica dell'«Omaggio a Pasolini», del «Canto di Dafne» e del «Juan Montalvo», ed è giurata della sezione Poesia del Premio Letterario Nazionale ASI Cultura – Casa Sanremo Writers 2027.</p>
+      </div>
+    </article>
   </div>
   <div class="board">
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#patrizio-avella">Patrizio Avella</a></span></div>
@@ -399,14 +448,14 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#joan-josep-barcelo">Joan Josep Barceló</a></span></div>
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#gianfranco-bontempi">Gianfranco Bontempi</a></span></div>
     <div class="role"><span class="r">Giuria</span><span class="n"><a href="#isabella-garanzini">Isabella Garanzini</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n">Mauro Montacchiesi</span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n">Marco Profili</span></div>
+    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#mauro-montacchiesi">Mauro Montacchiesi</a></span></div>
+    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#marco-profili">Marco Profili</a></span></div>
   </div>
   <div class="board">
-    <div class="role"><span class="r">Direzione segreteria</span><span class="n">Gaia Greco</span></div>
-    <div class="role"><span class="r">Direzione artistica</span><span class="n">Elisabetta Agresti</span></div>
-    <div class="role"><span class="r">Direzione artistica</span><span class="n">Giampiero Campese</span></div>
-    <div class="role"><span class="r">Direzione artistica</span><span class="n">Claudia Casadei</span></div>
+    <div class="role"><span class="r">Direzione segreteria</span><span class="n"><a href="#gaia-greco">Gaia Greco</a></span></div>
+    <div class="role"><span class="r">Direzione artistica</span><span class="n"><a href="#elisabetta-agresti">Elisabetta Agresti</a></span></div>
+    <div class="role"><span class="r">Direzione artistica</span><span class="n"><a href="#giampiero-campese">Giampiero Campese</a></span></div>
+    <div class="role"><span class="r">Direzione artistica</span><span class="n"><a href="#claudia-casadei">Claudia Casadei</a></span></div>
     <div class="role"><span class="r">Direzione artistica</span><span class="n">Filippo Papa</span></div>
     <div class="role"><span class="r">Promozione e informazione</span><span class="n">Francesca Parrilla Campese</span></div>
     <div class="role"><span class="r">Promozione e informazione</span><span class="n">Edoardo Sisti</span></div>
