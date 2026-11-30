@@ -111,6 +111,9 @@ section.alt{background:var(--bg-2)}
 .copyrow code{font-family:var(--ui);background:var(--bg-2);border:1px solid var(--rule);padding:4px 8px;word-break:break-all}
 .copyrow button{font-family:var(--ui);font-size:.78rem;border:1px solid var(--rule);background:transparent;color:var(--fg);padding:4px 10px;cursor:pointer}
 .note{font-size:1rem;color:var(--fg-2);max-width:70ch}
+.online{margin-top:40px;padding:28px;border:1px solid var(--gilt);background:var(--bg-2);display:grid;gap:14px}
+.online h3{font-family:var(--display);font-size:clamp(1.6rem,3.5vw,2.1rem);font-weight:500;margin:0}
+.online iframe{width:100%;min-height:600px;border:0;background:transparent}
 
 /* cerimonia */
 .ceremony{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
@@ -236,6 +239,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
     </div>
     <div class="ctas">
       <a class="btn primary" href="#partecipa">Come partecipare</a>
+      <a class="btn ghost" href="#iscrizione-online">Iscriviti online</a>
       <a class="btn ghost" href="bando-le-nove-muse-2026-27.pdf">Bando e scheda (PDF)</a>
     </div>
   </div>
@@ -294,6 +298,13 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
     <div class="step"><h3>Contributo volontario</h3><p>20 € per sezione, per le spese organizzative, anche cumulativi per più sezioni. Chi non può contribuire partecipa comunque.</p>
       <p class="ui muted">Bonifico intestato ad Associazione Culturalmente Toscana e Dintorni, causale «contributo volontario spese organizzative», oppure in contanti nel plico.</p>
       <div class="copyrow"><code id="iban">IT74J0538724504000047292161</code><button type="button" data-copy="iban">Copia IBAN</button></div></div>
+  </div>
+  <div class="online" id="iscrizione-online">
+    <p class="eyebrow">Novità</p>
+    <h3>Iscriviti online</h3>
+    <p>In alternativa alla posta e all'email puoi iscriverti direttamente qui: compila il modulo e carica le opere in PDF (massimo 10 MB per file). Per le sezioni C e D puoi caricare il PDF del libro oppure spedirne una copia per posta alla segreteria.</p>
+    <div class="ctas"><a class="btn primary" href="https://tally.so/r/bZdpd2" target="_blank" rel="noopener">Apri il modulo in una nuova pagina</a></div>
+    <iframe data-tally-src="https://tally.so/embed/bZdpd2?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" width="100%" height="1600" title="Iscrizione al Premio Le Nove Muse 2026-27"></iframe>
   </div>
   <p class="note">Le opere non vengono restituite: i libri sono donati a progetti culturali. La partecipazione implica l'accettazione del regolamento; i dati personali sono usati solo ai fini del concorso.</p>
 </div></section>
@@ -642,5 +653,6 @@ document.querySelectorAll('.yt').forEach(function(b){b.addEventListener('click',
   });
 })();
 </script>
+<script async src="https://tally.so/widgets/embed.js" onload="Tally.loadEmbeds()"></script>
 </body>
 </html>
