@@ -63,6 +63,9 @@ nav a{font-family:var(--ui);font-size:.82rem;color:var(--fg-2);text-decoration:n
 nav a:hover{color:var(--accent)}
 
 /* hero */
+.hero-art{margin:0;position:relative;border-bottom:1px solid var(--rule)}
+.hero-art img{display:block;width:100%;height:clamp(200px,30vw,400px);object-fit:cover;object-position:center 40%}
+.hero-art figcaption{font-family:var(--ui);font-size:.72rem;color:var(--fg-2);padding:6px 16px;text-align:right}
 .hero .wrap{padding-block:56px 40px;display:grid;gap:28px}
 .frieze{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--inscr);font-size:.72rem;letter-spacing:.2em;color:var(--fg-2);text-transform:uppercase}
 .frieze span{padding:0 10px;border-left:1px solid var(--rule)}
@@ -220,7 +223,9 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
 </div></header>
 
 <main id="top">
-<section class="hero"><div class="wrap">
+<section class="hero">
+  <figure class="hero-art"><img src="foto/opere/raffaello-parnaso.jpg" alt="Apollo e le Muse sul Parnaso tra i poeti" width="1556" height="600" style="object-position:center 35%"><figcaption>Raffaello, <i>Il Parnaso</i>, 1510–1511. Città del Vaticano, Stanza della Segnatura. Pubblico dominio, via Wikimedia Commons</figcaption></figure>
+  <div class="wrap">
   <div class="frieze" aria-label="Le nove Muse">
     <span>Calliope</span><span>Clio</span><span>Erato</span><span>Euterpe</span><span>Melpomene</span><span>Polimnia</span><span>Tersicore</span><span>Talia</span><span>Urania</span>
   </div>
