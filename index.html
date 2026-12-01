@@ -70,6 +70,16 @@ nav a:hover{color:var(--accent)}
 .frieze{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--inscr);font-size:.72rem;letter-spacing:.2em;color:var(--fg-2);text-transform:uppercase}
 .frieze span{padding:0 10px;border-left:1px solid var(--rule)}
 .frieze span:first-child{border-left:0;padding-left:0}
+.frieze a{padding:0 10px;border-left:1px solid var(--rule);color:inherit;text-decoration:none}
+.frieze a:first-child{border-left:0;padding-left:0}
+.frieze a:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--gilt)}
+/* le nove muse */
+.muses{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 32px;counter-reset:m}
+.muse{display:grid;gap:6px;align-content:start;padding-top:14px;border-top:1px solid var(--rule);scroll-margin-top:90px}
+.muse .gr{font-family:var(--inscr);font-size:.78rem;letter-spacing:.12em;color:var(--gilt)}
+.muse h3{margin:0}
+.muse .art{font-family:var(--ui);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.muse:target{background:var(--bg-2);outline:1px solid var(--gilt);outline-offset:8px}
 .hero h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:500;letter-spacing:-.01em}
 .hero h1 em{font-style:italic;color:var(--accent)}
 .hero .lede{max-width:60ch;font-size:1.25rem;color:var(--fg-2)}
@@ -227,7 +237,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
   <figure class="hero-art"><img src="foto/opere/raffaello-parnaso.jpg" alt="Apollo e le Muse sul Parnaso tra i poeti" width="1556" height="600" style="object-position:center 35%"><figcaption>Raffaello, <i>Il Parnaso</i>, 1510–1511. Città del Vaticano, Stanza della Segnatura. Pubblico dominio, via Wikimedia Commons</figcaption></figure>
   <div class="wrap">
   <div class="frieze" aria-label="Le nove Muse">
-    <span>Calliope</span><span>Clio</span><span>Erato</span><span>Euterpe</span><span>Melpomene</span><span>Polimnia</span><span>Tersicore</span><span>Talia</span><span>Urania</span>
+    <a href="#musa-calliope">Calliope</a><a href="#musa-clio">Clio</a><a href="#musa-erato">Erato</a><a href="#musa-euterpe">Euterpe</a><a href="#musa-melpomene">Melpomene</a><a href="#musa-polimnia">Polimnia</a><a href="#musa-tersicore">Tersicore</a><a href="#musa-talia">Talia</a><a href="#musa-urania">Urania</a>
   </div>
   <p class="eyebrow">Premio Intercontinentale di Arte Letteraria · Edizione 2026–27 · Parma</p>
   <h1>Le Nove <em>Muse</em></h1>
@@ -247,6 +257,67 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <a class="btn ghost" href="#iscrizione-online">Iscriviti online</a>
       <a class="btn ghost" href="bando-le-nove-muse-2026-27.pdf">Bando e scheda (PDF)</a>
     </div>
+  </div>
+</div></section>
+
+<section class="band alt" id="muse"><div class="wrap">
+  <div class="head"><p class="eyebrow">Le nove Muse</p><h2>Chi sono le Muse</h2>
+  <p class="muted">Figlie di Zeus e di Mnemosine, la Memoria, le Muse abitano il Monte Elicona e il Parnaso e accompagnano Apollo Musagete. Nella <i>Teogonia</i> Esiodo ne fissa i nomi: sono nove, e ognuna custodisce un'arte.</p></div>
+  <div class="muses">
+    <article class="muse" id="musa-calliope">
+      <span class="gr" lang="grc">Καλλιόπη · «dalla bella voce»</span>
+      <h3>Calliope</h3>
+      <span class="art">Musa della poesia epica</span>
+      <p>Tiene la tavoletta e lo stilo, o un libro, e porta una corona d'oro. Esiodo la chiama la più illustre delle sorelle; secondo il mito è madre di Orfeo.</p>
+    </article>
+    <article class="muse" id="musa-clio">
+      <span class="gr" lang="grc">Κλειώ · «colei che rende celebri»</span>
+      <h3>Clio</h3>
+      <span class="art">Musa della storia</span>
+      <p>Si riconosce dal rotolo di pergamena e talvolta dalla tromba della fama: custodisce il ricordo delle imprese degli uomini.</p>
+    </article>
+    <article class="muse" id="musa-erato">
+      <span class="gr" lang="grc">Ἐρατώ · «l'amabile»</span>
+      <h3>Erato</h3>
+      <span class="art">Musa della poesia d'amore</span>
+      <p>Suona la cetra o la lira ed è spesso coronata di rose e di mirto: ispira i versi lirici e amorosi.</p>
+    </article>
+    <article class="muse" id="musa-euterpe">
+      <span class="gr" lang="grc">Εὐτέρπη · «colei che rallegra»</span>
+      <h3>Euterpe</h3>
+      <span class="art">Musa della musica e della poesia lirica</span>
+      <p>Il suo attributo è il doppio flauto, l'aulos: accompagna il canto e la poesia cantata.</p>
+    </article>
+    <article class="muse" id="musa-melpomene">
+      <span class="gr" lang="grc">Μελπομένη · «colei che canta»</span>
+      <h3>Melpomene</h3>
+      <span class="art">Musa della tragedia</span>
+      <p>Porta la maschera tragica, spesso il pugnale o la clava, e calza i coturni degli attori tragici.</p>
+    </article>
+    <article class="muse" id="musa-polimnia">
+      <span class="gr" lang="grc">Πολύμνια · «dai molti inni»</span>
+      <h3>Polimnia</h3>
+      <span class="art">Musa degli inni sacri e dell'eloquenza</span>
+      <p>Avvolta in un ampio velo, in atteggiamento raccolto e pensoso, a volte con il dito sulle labbra: veglia sulla poesia sacra, sulla retorica e sulla memoria.</p>
+    </article>
+    <article class="muse" id="musa-tersicore">
+      <span class="gr" lang="grc">Τερψιχόρη · «che gode della danza»</span>
+      <h3>Tersicore</h3>
+      <span class="art">Musa della danza e del canto corale</span>
+      <p>Danza tenendo la lira: è la Musa del movimento e del coro.</p>
+    </article>
+    <article class="muse" id="musa-talia">
+      <span class="gr" lang="grc">Θάλεια · «la festosa»</span>
+      <h3>Talia</h3>
+      <span class="art">Musa della commedia e della poesia pastorale</span>
+      <p>Porta la maschera comica, il bastone da pastore e una corona d'edera.</p>
+    </article>
+    <article class="muse" id="musa-urania">
+      <span class="gr" lang="grc">Οὐρανία · «la celeste»</span>
+      <h3>Urania</h3>
+      <span class="art">Musa dell'astronomia</span>
+      <p>Regge il globo celeste e il compasso: guida lo sguardo verso le stelle e l'armonia del cosmo.</p>
+    </article>
   </div>
 </div></section>
 
