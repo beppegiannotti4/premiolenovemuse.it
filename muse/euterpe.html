@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Euterpe, Musa della musica e della poesia lirica · Le Nove Muse</title>
+<meta name="description" content="Euterpe, Musa della musica e della poesia lirica: il mito, gli attributi, i versi che la invocano.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+/* Layout: una sola pagina a fasce, come giuseppegiannotti.com; il fregio delle nove Muse apre, le quattro "sorgenti" sono il cuore. */
+html{scroll-behavior:smooth}
+:root{
+  --bg:#eef0f2; --bg-2:#e2e6ea; --fg:#1a1f2b; --fg-2:#545c69; --rule:#c5ccd5;
+  --accent:#27466f;      /* blu Ippocrene */
+  --accent-ink:#ffffff;
+  --gilt:#94702c;        /* alloro, per premi e date */
+  --draft:#8a5a12; --draft-bg:#f6ecd6;
+  --display:"Cormorant Garamond",Garamond,Georgia,serif;
+  --body:"EB Garamond",Garamond,Georgia,serif;
+  --inscr:"Cinzel","Trajan Pro",Georgia,serif;
+  --ui:"IBM Plex Sans","Helvetica Neue",Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#13171e; --bg-2:#1b2029; --fg:#e7e5de; --fg-2:#a2a8b2; --rule:#333a46;
+  --accent:#8fb0dc; --accent-ink:#0f1520; --gilt:#d2ae67; --draft:#e9c27a; --draft-bg:#2c2416; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#13171e; --bg-2:#1b2029; --fg:#e7e5de; --fg-2:#a2a8b2; --rule:#333a46;
+  --accent:#8fb0dc; --accent-ink:#0f1520; --gilt:#d2ae67; --draft:#e9c27a; --draft-bg:#2c2416; color-scheme:dark}
+
+*{box-sizing:border-box}
+img{max-width:100%;height:auto;display:block}
+[id]{scroll-margin-top:80px}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:1.15rem;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(2rem,4.5vw,2.8rem)}
+h3{font-size:1.55rem}
+p{margin:0}
+.eyebrow{font-family:var(--inscr);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gilt)}
+.ui{font-family:var(--ui);font-size:.85rem}
+.muted{color:var(--fg-2)}
+.ipotesi{font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.02em;color:var(--draft);background:var(--draft-bg);border-radius:3px;padding:1px 6px;white-space:nowrap;vertical-align:middle}
+
+/* barra bozza */
+.draftbar{background:var(--draft-bg);color:var(--draft);font-family:var(--ui);font-size:.82rem}
+.draftbar .wrap{padding-block:8px}
+
+/* testata */
+header.top{border-bottom:1px solid var(--rule);position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px;flex-wrap:wrap}
+.brand{font-family:var(--inscr);font-weight:600;letter-spacing:.14em;font-size:.95rem;color:var(--fg);text-decoration:none}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 18px;margin:0;padding:0}
+nav a{font-family:var(--ui);font-size:.82rem;color:var(--fg-2);text-decoration:none}
+nav a:hover{color:var(--accent)}
+
+/* hero */
+.hero-art{margin:0;position:relative;border-bottom:1px solid var(--rule)}
+.hero-art img{display:block;width:100%;height:clamp(200px,30vw,400px);object-fit:cover;object-position:center 40%}
+.hero-art figcaption{font-family:var(--ui);font-size:.72rem;color:var(--fg-2);padding:6px 16px;text-align:right}
+.hero .wrap{padding-block:56px 40px;display:grid;gap:28px}
+.frieze{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--inscr);font-size:.72rem;letter-spacing:.2em;color:var(--fg-2);text-transform:uppercase}
+.frieze span{padding:0 10px;border-left:1px solid var(--rule)}
+.frieze span:first-child{border-left:0;padding-left:0}
+.frieze a{padding:0 10px;border-left:1px solid var(--rule);color:inherit;text-decoration:none}
+.frieze a:first-child{border-left:0;padding-left:0}
+.frieze a:hover{color:var(--accent);text-decoration:underline;text-decoration-color:var(--gilt)}
+/* le nove muse */
+.muses{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 32px;counter-reset:m}
+.muse{display:grid;gap:6px;align-content:start;padding-top:14px;border-top:1px solid var(--rule);scroll-margin-top:90px}
+.muse .gr{font-family:var(--inscr);font-size:.78rem;letter-spacing:.12em;color:var(--gilt)}
+.muse h3{margin:0}
+.muse .art{font-family:var(--ui);font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.muse:target{background:var(--bg-2);outline:1px solid var(--gilt);outline-offset:8px}
+.hero h1{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:500;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero .lede{max-width:60ch;font-size:1.25rem;color:var(--fg-2)}
+.epigraph{margin:0;max-width:52ch;border-left:2px solid var(--gilt);padding:4px 0 4px 20px}
+.epigraph blockquote{margin:0;font-family:var(--display);font-size:1.45rem;line-height:1.35;font-style:italic}
+.epigraph p{margin:8px 0 0;font-size:1.05rem;color:var(--fg-2)}
+.epigraph figcaption{margin-top:6px;font-family:var(--inscr);font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gilt)}
+.epigraph-band .wrap{padding-block:40px;display:flex;justify-content:center}
+.hero-row{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-end;justify-content:space-between;border-top:1px solid var(--rule);padding-top:24px}
+.countdown{display:flex;align-items:baseline;gap:12px}
+.countdown b{font-family:var(--display);font-size:3.6rem;font-weight:600;line-height:1;color:var(--gilt);font-variant-numeric:tabular-nums}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font-family:var(--ui);font-size:.9rem;font-weight:500;padding:11px 18px;border-radius:2px;text-decoration:none;border:1px solid var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{color:var(--accent)}
+
+section.band{border-top:1px solid var(--rule)}
+section.band>.wrap{padding-block:56px;display:grid;gap:32px}
+section.alt{background:var(--bg-2)}
+.head{display:grid;gap:10px;max-width:62ch}
+
+/* date */
+.dates{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid var(--fg)}
+.date{padding:18px 18px 18px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px}
+.date time{font-family:var(--display);font-size:1.9rem;font-weight:600;color:var(--fg)}
+.date.key time{color:var(--gilt)}
+
+/* sorgenti */
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.src{border:1px solid var(--rule);background:var(--bg);padding:22px;display:grid;gap:10px;align-content:start}
+.src .letter{font-family:var(--inscr);font-size:2.4rem;line-height:1;color:var(--accent)}
+.src .what{font-family:var(--ui);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.src .myth{font-style:italic;color:var(--fg-2);font-size:1rem;border-top:1px solid var(--rule);padding-top:10px}
+.specials{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.special{display:grid;gap:4px;padding-left:16px;border-left:2px solid var(--gilt)}
+
+/* come partecipare */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;counter-reset:s}
+.step{display:grid;gap:8px;align-content:start}
+.step::before{counter-increment:s;content:"Passo " counter(s);font-family:var(--inscr);font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gilt)}
+.copyrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:var(--ui);font-size:.85rem}
+.copyrow code{font-family:var(--ui);background:var(--bg-2);border:1px solid var(--rule);padding:4px 8px;word-break:break-all}
+.copyrow button{font-family:var(--ui);font-size:.78rem;border:1px solid var(--rule);background:transparent;color:var(--fg);padding:4px 10px;cursor:pointer}
+.note{font-size:1rem;color:var(--fg-2);max-width:70ch}
+.online{margin-top:40px;padding:28px;border:1px solid var(--gilt);background:var(--bg-2);display:grid;gap:14px}
+.online h3{font-family:var(--display);font-size:clamp(1.6rem,3.5vw,2.1rem);font-weight:500;margin:0}
+.online iframe{width:100%;min-height:600px;border:0;background:transparent}
+
+/* cerimonia */
+.ceremony{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+.ceremony .big{font-family:var(--display);font-size:clamp(2.2rem,5vw,3.4rem);font-weight:500;line-height:1.05}
+.ceremony .big em{color:var(--gilt)}
+.poster-img{border:1px solid var(--rule)}
+.poster{border:1px solid var(--rule);aspect-ratio:3/4;max-width:100%;display:grid;place-items:center;text-align:center;padding:24px;background:var(--bg-2)}
+@media (max-width:720px){.ceremony{grid-template-columns:1fr}}
+
+/* storia */
+.timeline{list-style:none;margin:0;padding:0;display:grid}
+.timeline li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--rule)}
+.timeline .y{font-family:var(--inscr);font-size:.9rem;letter-spacing:.1em;color:var(--gilt)}
+.timeline .city{font-family:var(--display);font-size:1.5rem;font-weight:600;display:block}
+@media (max-width:560px){.timeline li{grid-template-columns:1fr;gap:4px}}
+.muse-note{border-left:3px solid var(--gilt);padding:4px 0 4px 20px;max-width:70ch;display:grid;gap:8px}
+.muse-note p{margin:0}
+.editions{display:grid;gap:0}
+.edition{display:grid;grid-template-columns:230px minmax(0,1fr);gap:12px 32px;padding:32px 0;border-top:1px solid var(--rule)}
+.ed-head{display:grid;gap:4px;align-content:start}
+.ed-head .y{font-family:var(--inscr);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gilt)}
+.ed-head h3{font-size:2.4rem}
+.ed-body{display:grid;gap:14px;max-width:68ch}
+.ed-body p{margin:0}
+.ed-facts{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 16px;margin:0;font-size:.98rem}
+.ed-facts dt{font-family:var(--ui);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fg-2);padding-top:4px}
+.ed-facts dd{margin:0}
+.ed-gallery{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:10px;margin-top:8px}
+.ed-gallery figure{margin:0;position:relative;overflow:hidden;border-radius:4px;background:var(--bg-2)}
+.ed-gallery figure.wide{grid-row:span 2}
+.ed-gallery img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:3/2}
+.ed-gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 12px 8px;font-family:var(--ui);font-size:.75rem;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.edition.next .ed-head h3{color:var(--accent)}
+.credit{font-size:.75rem;margin:0}
+.ed-finale{grid-column:1/-1;display:grid;grid-template-columns:2fr 1fr;gap:10px;align-items:start}
+.ed-finale figure{margin:0;display:grid;gap:6px}
+.ed-finale img{width:100%;height:auto;display:block;border-radius:4px}
+.ed-finale figcaption{font-family:var(--ui);font-size:.75rem;color:var(--fg-2)}
+@media (max-width:720px){.ed-finale{grid-template-columns:1fr}}
+.ed-intl{grid-column:1/-1;display:grid;gap:10px;margin-top:8px}
+.ed-intl .eyebrow{margin:0}
+.intl-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;align-items:start}
+.intl-grid figure{margin:0;display:grid;gap:6px}
+.intl-grid img{width:100%;height:auto;display:block;border-radius:4px}
+.intl-grid figcaption{font-family:var(--ui);font-size:.75rem;color:var(--fg-2)}
+@media (max-width:720px){.intl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ed-video{grid-column:1/-1;max-width:720px;display:grid;gap:8px}
+.yt{all:unset;box-sizing:border-box;cursor:pointer;width:100%;aspect-ratio:16/9;max-height:520px;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;padding:16px;border-radius:4px;color:#fff;background:radial-gradient(circle at 50% 40%,#2e4f7d,#101826)}
+.yt:focus-visible{outline:2px solid var(--gilt);outline-offset:3px}
+.yt-play{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-size:1.6rem;background:var(--gilt);color:#fff;padding-left:4px;box-sizing:border-box}
+.yt-t{font-family:var(--display);font-size:1.6rem;font-weight:600}
+.yt-n{font-size:.75rem;opacity:.8}
+.ed-video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:4px;display:block}
+@media (max-width:720px){.edition{grid-template-columns:1fr}.ed-facts{grid-template-columns:1fr;gap:2px}.ed-facts dd{margin-bottom:8px}.ed-gallery{grid-template-columns:1fr}.ed-gallery figure.wide{grid-row:auto}}
+
+/* comitato */
+.board{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:24px 32px}
+.role{display:grid;gap:2px}
+.role .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.role .n{font-family:var(--display);font-size:1.35rem;font-weight:600}
+.role.lead .n{font-size:1.7rem}
+.role .n a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
+.role .n a:hover{color:var(--accent)}
+.jury{font-size:1.1rem}
+.profiles{display:grid;gap:28px}
+.profile{display:grid;grid-template-columns:110px minmax(0,1fr);gap:20px;align-items:start;padding-top:20px;border-top:1px solid var(--rule)}
+.profile img{width:110px;height:110px;border-radius:50%;object-fit:cover;border:1px solid var(--rule)}
+.profile .mono{width:110px;height:110px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font-size:1.6rem;letter-spacing:.04em;color:var(--gilt)}
+.profile .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
+.profile h3 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
+.profile p{max-width:68ch}
+@media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img,.profile .mono{width:72px;height:72px}.profile .mono{font-size:1.1rem}}
+
+
+.partners{display:flex;flex-wrap:wrap;gap:10px}
+.partners span{font-family:var(--ui);font-size:.85rem;border:1px solid var(--rule);padding:6px 12px;border-radius:2px}
+
+.albo{border:1px dashed var(--rule);padding:28px;display:grid;gap:8px;text-align:left}
+
+/* contatti */
+.contacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px}
+.contact{display:grid;gap:4px}
+.contact .v{font-family:var(--ui);font-size:.95rem;word-break:break-all}
+
+footer{border-top:1px solid var(--rule)}
+footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:var(--ui);font-size:.8rem;color:var(--fg-2)}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .9s ease-out both}@keyframes rise{from{opacity:.0001;transform:translateY(8px)}}}
+
+.muse-page .wrap{display:grid;gap:28px}
+.mp-grid{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:start}
+.mp-grid figure{margin:0;display:grid;gap:8px;position:sticky;top:90px}
+.mp-grid figure img{width:100%;height:auto}
+.mp-grid figcaption{font-family:var(--ui);font-size:.75rem;color:var(--fg-2)}
+.mp-text{display:grid;gap:18px;max-width:68ch}
+.mp-text h2{font-size:1.6rem;margin:12px 0 0}
+.mp-text blockquote{margin:0;padding-left:18px;border-left:2px solid var(--gilt);font-style:italic}
+.mp-text blockquote cite{display:block;font-style:normal;font-family:var(--ui);font-size:.78rem;color:var(--fg-2);margin-top:6px}
+.mp-gr{font-family:var(--inscr);letter-spacing:.12em;color:var(--gilt)}
+.mp-nav{display:flex;flex-wrap:wrap;gap:6px 0;font-family:var(--inscr);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border-top:1px solid var(--rule);padding-top:20px}
+.mp-nav a,.mp-nav span{padding:0 10px;border-left:1px solid var(--rule);color:var(--fg-2);text-decoration:none}
+.mp-nav a:first-child,.mp-nav span:first-child{border-left:0;padding-left:0}
+.mp-nav span{color:var(--accent)}
+@media (max-width:760px){.mp-grid{grid-template-columns:1fr}.mp-grid figure{position:static;max-width:320px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../">LE NOVE MUSE</a>
+  <nav aria-label="Navigazione"><ul>
+    <li><a href="../#muse">Le nove Muse</a></li>
+    <li><a href="../#partecipa">Partecipa</a></li>
+    <li><a href="../">Torna al premio</a></li>
+  </ul></nav>
+</div></header>
+<main>
+<section class="band muse-page"><div class="wrap">
+  <div class="head"><p class="eyebrow">Le nove Muse · Musa della musica e della poesia lirica</p><h1 style="font-size:clamp(2.6rem,7vw,4.6rem);font-weight:500">Euterpe</h1>
+  <p class="mp-gr" lang="grc">Εὐτέρπη · «colei che rallegra»</p></div>
+  <div class="mp-grid">
+    <figure><img src="../foto/muse/clio-euterpe-talia.webp" width="600" height="608" alt="Tre Muse in un paesaggio: Clio con la tromba e il libro, Euterpe che suona il flauto, Talia con la maschera"><figcaption>Eustache Le Sueur, <i>Clio, Euterpe e Talia</i>, 1652–1655, dal Cabinet des Muses dell'Hôtel Lambert. Parigi, Museo del Louvre. Pubblico dominio, via Wikimedia Commons</figcaption></figure>
+    <div class="mp-text">
+      <p>Il nome di Euterpe unisce <i>eu</i>, «bene», e <i>térpein</i>, «rallegrare»: è la Musa che dà gioia, signora della musica e della poesia lirica, quella che nell'antichità si cantava accompagnata dagli strumenti. Come le sorelle è figlia di Zeus e di Mnemosine.</p>
+      <h2>Il mito</h2>
+      <p>Di lei si raccontano pochi miti. Secondo alcuni autori antichi fu madre di Reso, il re trace che combatté a Troia al fianco dei Troiani, nato dalla sua unione con il dio fluviale Strimone; altre fonti attribuiscono questa maternità a Calliope o a Tersicore.</p>
+      <h2>Come riconoscerla</h2>
+      <p>Il suo attributo è il doppio flauto, l'<i>aulos</i>, a volte accompagnato da altri strumenti a fiato e da una ghirlanda di fiori. Nel dipinto di Eustache Le Sueur è la Musa al centro, sullo sfondo, vestita di grigio azzurro, che suona il flauto con gli occhi socchiusi.</p>
+      <h2>I versi che la invocano</h2>
+      <p>Nella prima delle sue odi Orazio affida a Euterpe e a Polimnia la propria sorte di poeta:</p>
+      <blockquote>si neque tibias<br>Euterpe cohibet nec Polyhymnia<br>Lesboum refugit tendere barbiton<cite>Orazio, <i>Odi</i>, I, 1, 32–34</cite></blockquote>
+      <p>«…se Euterpe non mi nega il suo flauto e Polimnia non rifiuta di accordare la cetra di Lesbo»: la cetra di Lesbo è quella di Saffo e di Alceo, la stessa voce che il premio ha scelto come epigrafe.</p>
+      <h2>Euterpe e il premio</h2>
+      <p>Euterpe è la Musa della poesia che si fa musica: veglia sulle sezioni di poesia del premio, la poesia inedita «Monte Elicona» e la poesia edita «Monte Parnaso».</p>
+      <p class="ui"><a href="../#musa-euterpe">← Torna alle nove Muse</a></p>
+    </div>
+  </div>
+  <nav class="mp-nav" aria-label="Le nove Muse"><a href="calliope.html">Calliope</a><a href="clio.html">Clio</a><a href="erato.html">Erato</a><span aria-current="page">Euterpe</span><a href="melpomene.html">Melpomene</a><a href="polimnia.html">Polimnia</a><a href="tersicore.html">Tersicore</a><a href="talia.html">Talia</a><a href="urania.html">Urania</a></nav>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <span>Premio Intercontinentale di Arte Letteraria «Le Nove Muse» · Associazione Culturalmente Toscana e Dintorni</span>
+  <span><a href="https://www.wikipoesia.it/wiki/Premio_Intercontinentale_di_Arte_Letteraria_%C2%ABLe_Nove_Muse%C2%BB" target="_blank" rel="noopener">Il premio su Wikipoesia</a> · <a href="../privacy.html">Informativa privacy</a> · Nessun cookie di profilazione</span>
+</div></footer>
+</body>
+</html>
