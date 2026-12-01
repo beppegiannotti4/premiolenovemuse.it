@@ -197,6 +197,19 @@ section.alt{background:var(--bg-2)}
 .profile .mono{width:110px;height:110px;border-radius:50%;border:1px solid var(--rule);display:grid;place-items:center;font-size:1.6rem;letter-spacing:.04em;color:var(--gilt)}
 .profile .r{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
 .profile h3 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
+.org{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px 32px;padding:24px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.org-g{display:grid;gap:6px;align-content:start}
+.org-t{font-family:var(--ui);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);text-decoration:none;font-weight:600}
+.org-t:hover{text-decoration:underline}
+.org-l{font-family:var(--ui);font-size:.7rem;color:var(--fg-2);margin-top:4px}
+.org ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.org li a{font-family:var(--display);font-size:1.15rem;font-weight:600;color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
+.org li a:hover{color:var(--accent)}
+.group{display:grid;gap:20px;scroll-margin-top:80px}
+.group-t{font-size:1.9rem;display:flex;align-items:center;gap:16px}
+.group-t::after{content:"";flex:1;height:1px;background:var(--gilt);opacity:.6}
+.profile h4{font-family:var(--display);font-weight:600;font-size:1.55rem;line-height:1.1;margin:0}
+.profile h4 a{color:inherit;text-decoration-color:var(--gilt);text-decoration-thickness:1px}
 .profile p{max-width:68ch}
 @media (max-width:520px){.profile{grid-template-columns:72px minmax(0,1fr);gap:14px}.profile img,.profile .mono{width:72px;height:72px}.profile .mono{font-size:1.1rem}}
 
@@ -408,18 +421,40 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
 
 <section class="band" id="comitato"><div class="wrap">
   <div class="head"><p class="eyebrow">Chi fa il premio</p><h2>Comitato e giuria</h2></div>
-  <div class="board">
-    <div class="role lead"><span class="r">Copresidente del premio</span><span class="n"><a href="#marina-pratici">Marina Pratici</a></span></div>
-    <div class="role lead"><span class="r">Copresidente del premio</span><span class="n"><a href="#giuseppe-giannotti">Giuseppe Giannotti</a></span></div>
-    <div class="role lead"><span class="r">Presidente onorario</span><span class="n"><a href="#giacomo-bugliani">Giacomo Bugliani</a></span></div>
-    <div class="role lead"><span class="r">Presidente di giuria</span><span class="n"><a href="#matteo-nerbi">Matteo Nerbi</a></span></div>
-  </div>
-  <div class="profiles">
+  <nav class="org" aria-label="Organigramma">
+    <div class="org-g"><a class="org-t" href="#gruppo-presidenza">Presidenza</a>
+      <span class="org-l">Copresidente del premio</span>
+      <ul><li><a href="#marina-pratici">Marina Pratici</a></li><li><a href="#giuseppe-giannotti">Giuseppe Giannotti</a></li></ul>
+      <span class="org-l">Presidente onorario</span>
+      <ul><li><a href="#giacomo-bugliani">Giacomo Bugliani</a></li></ul>
+    </div>
+    <div class="org-g"><a class="org-t" href="#gruppo-giuria">Giuria</a>
+      <span class="org-l">Presidente di giuria</span>
+      <ul><li><a href="#matteo-nerbi">Matteo Nerbi</a></li></ul>
+      <span class="org-l">Giurati</span>
+      <ul><li><a href="#patrizio-avella">Patrizio Avella</a></li><li><a href="#maddalena-baldini">Maddalena Baldini</a></li><li><a href="#joan-josep-barcelo">Joan Josep Barceló</a></li><li><a href="#stefano-boldorini">Stefano Boldorini</a></li><li><a href="#gianfranco-bontempi">Gianfranco Bontempi</a></li><li><a href="#isabella-garanzini">Isabella Garanzini</a></li><li><a href="#mauro-montacchiesi">Mauro Montacchiesi</a></li><li><a href="#marco-profili">Marco Profili</a></li></ul>
+    </div>
+    <div class="org-g"><a class="org-t" href="#gruppo-segreteria">Segreteria</a>
+      <ul><li><a href="#gaia-greco">Gaia Greco</a></li></ul>
+    </div>
+    <div class="org-g"><a class="org-t" href="#gruppo-direzione-artistica">Direzione artistica</a>
+      <ul><li><a href="#elisabetta-agresti">Elisabetta Agresti</a></li><li><a href="#giampiero-campese">Giampiero Campese</a></li><li><a href="#claudia-casadei">Claudia Casadei</a></li><li><a href="#filippo-papa">Filippo Papa</a></li></ul>
+    </div>
+    <div class="org-g"><a class="org-t" href="#gruppo-promozione">Promozione e informazione</a>
+      <ul><li><a href="#francesca-parrilla-campese">Francesca Parrilla Campese</a></li><li><a href="#edoardo-sisti">Edoardo Sisti</a></li></ul>
+    </div>
+    <div class="org-g"><a class="org-t" href="#gruppo-logistica">Logistica</a>
+      <ul><li><a href="#alessandra-casciari">Alessandra Casciari</a></li><li><a href="#donatella-gabrielli-lagomarsini">Donatella Gabrielli Lagomarsini</a></li><li><a href="#silvia-prota">Silvia Prota</a></li></ul>
+    </div>
+  </nav>
+  <div class="group" id="gruppo-presidenza">
+    <h3 class="group-t">Presidenza</h3>
+    <div class="profiles">
     <article class="profile" id="marina-pratici">
       <img src="foto/marina-pratici.jpg" width="246" height="245" alt="Marina Pratici" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Copresidente del premio</span>
-        <h3><a href="https://marinapratici.weebly.com/" rel="noopener">Marina Pratici</a></h3>
+        <h4><a href="https://marinapratici.weebly.com/" rel="noopener">Marina Pratici</a></h4>
         <p>Marina Pratici (Viareggio, 1961), dopo la maturità classica, si laurea in Giurisprudenza e, a seguire, in Lettere, perfezionando questo percorso di studi con il master «Teorie critiche comparate». Già docente a contratto, è conferenziere presso prestigiose università italiane e straniere e Vicerettore dell'UIEC – Università Internazionale Europea.</p>
         <p>Ha ricevuto importanti distinzioni internazionali, quali il Premio Alessandro Magno ad Atene, Donna dell'anno a Barcellona, Dama della Cultura UNESCO a Parigi, Ambasciatrice della Cultura italiana a New York. Le sono state conferite la Medaglia della Presidenza del Senato della Repubblica Italiana per il contrasto alla violenza di genere, la Medaglia di S.S. Benedetto XVI per l'impegno sociale, due lauree honoris causa e 24 premi alla carriera.</p>
         <p>Ha pubblicato 27 saggi e numerosi articoli critico-letterari; le sue opere letterarie sono state tradotte in più lingue e presentate in tour mondiali. A dicembre 2026 presenterà il suo ultimo saggio in Colombia (Università di Bogotà) e in Messico (UNAM). È stata candidata al Premio Nobel per la Letteratura. Il 4 novembre 2026 le è stata conferita dal Presidente della Repubblica Italiana l'onorificenza di Commendatore dell'Ordine al Merito della Repubblica Italiana.</p>
@@ -429,7 +464,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/giuseppe-giannotti.jpg" width="400" height="400" alt="Giuseppe Giannotti" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Copresidente del premio</span>
-        <h3><a href="https://giuseppegiannotti.com/" rel="noopener">Giuseppe Giannotti</a></h3>
+        <h4><a href="https://giuseppegiannotti.com/" rel="noopener">Giuseppe Giannotti</a></h4>
         <p>Poeta, vive ad Aulla, in Lunigiana, dove fa il farmacista. La sua raccolta <i>La Costruzione di un'Immagine</i> (Edizioni Helicon, 2025) ha vinto il Premio Opera Prima alla Via dei Libri di Pontremoli. Conduce <i>Stregati</i>, programma di poesia su RadioElle Lunigiana e Lunigiana Web TV, ed è giurato di diversi premi letterari, tra cui «La Via dei Libri», di cui è vicepresidente di giuria. Nel 2026 è finalista per la poesia al Premio Letterario Zeno con <i>Le sottane nere</i>, è stato selezionato per la poesia inedita al Premio Internazionale di Letteratura Città di Como e ha ricevuto il Premio Eccellenza alla Carriera all'Omaggio a Pasolini di Roma.</p>
       </div>
     </article>
@@ -437,15 +472,20 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/giacomo-bugliani.jpg" width="240" height="240" alt="Giacomo Bugliani" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Presidente onorario</span>
-        <h3><a href="https://www.settegiorni.net/2026/10/05/intervista-a-giacomo-bugliani/" rel="noopener">Giacomo Bugliani</a></h3>
+        <h4><a href="https://www.settegiorni.net/2026/10/05/intervista-a-giacomo-bugliani/" rel="noopener">Giacomo Bugliani</a></h4>
         <p>Avvocato e dottore di ricerca, di Massa. Dal 2015 al 2025 è stato consigliere regionale della Toscana, dove ha presieduto la Prima Commissione consiliare (Bilancio e Affari istituzionali). Dal luglio 2026 è commissario dell'Agenzia regionale Toscana Promozione Turistica. Scrittore e critico, dal 2013 presiede il Premio Letterario «Sandomenichino» di Massa, fondato nel 1958, ed è presidente di giuria del Premio Internazionale di Arte Letteraria «Pablo Neruda» di Carrara.</p>
       </div>
     </article>
+    </div>
+  </div>
+  <div class="group" id="gruppo-giuria">
+    <h3 class="group-t">Giuria</h3>
+    <div class="profiles">
     <article class="profile" id="matteo-nerbi">
       <img src="foto/matteo-nerbi.jpg" width="380" height="380" alt="Matteo Nerbi" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Presidente di giuria</span>
-        <h3><a href="https://www.fattitaliani.it/2026/07/matteo-nerbi-il-continuo-confronto-tra.html" rel="noopener">Matteo Nerbi</a></h3>
+        <h4><a href="https://www.fattitaliani.it/2026/07/matteo-nerbi-il-continuo-confronto-tra.html" rel="noopener">Matteo Nerbi</a></h4>
         <p>Nato a Carrara nel 1976, è avvocato civilista, laureato in Giurisprudenza all'Università di Pisa. Accanto alla professione scrive in prosa e in versi, in un dialogo continuo tra letteratura e musica. Con i racconti di «Voce Narrante» ha pubblicato <i>Utrum</i> (GFE, 2024), premiato in oltre venti concorsi, tra cui il primo premio alla «Via dei Libri – Città di Pontremoli», e <i>In absentia</i> (GFE, 2026). Sue poesie sono uscite su riviste e antologie e sono state tradotte in polacco e in inglese. Dal 2025 è giurato di diversi premi letterari.</p>
       </div>
     </article>
@@ -453,7 +493,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/patrizio-avella.jpg" width="300" height="300" alt="Patrizio Avella" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3><a href="https://www.ilgiunco.net/2020/07/27/a-tu-per-tu-con-patrice-avella-il-giornalista-francese-che-si-e-innamorato-della-maremma/" rel="noopener">Patrizio Avella</a></h3>
+        <h4><a href="https://www.ilgiunco.net/2020/07/27/a-tu-per-tu-con-patrice-avella-il-giornalista-francese-che-si-e-innamorato-della-maremma/" rel="noopener">Patrizio Avella</a></h4>
         <p>Scrittore, giornalista ed enogastronomo, firma i suoi libri come Patrice Avella. Nato in Borgogna da famiglia di origine italiana, dal 2015 vive a Scansano, in Maremma. È presidente di giuria del Premio Letterario Internazionale «Omaggio a Pasolini», che si svolge a Roma e a Parigi, e presidente internazionale del Premio «Il Canto di Dafne» di Carrara. Con il romanzo <i>Rome criminelle</i> ha vinto a Parigi il Prix Européen et Méditerranéen della Fondation Jean Monnet. Per Il Foglio Letterario ha pubblicato romanzi noir e saggi tra arte, cinema e cucina, tra cui <i>Modigliani, l'amore &amp; Paris</i>, <i>Il Piccolo Principe e le sue muse</i> e, con Gordiano Lupi, <i>Pier Paolo Pasolini. Il cinema, l'amore &amp; Roma</i>.</p>
       </div>
     </article>
@@ -461,7 +501,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/maddalena-baldini.jpg" width="300" height="300" alt="Maddalena Baldini" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3><a href="https://www.milanoincontra.it/maddalena-baldini-il-lacrimar-degli-alberi/" rel="noopener">Maddalena Baldini</a></h3>
+        <h4><a href="https://www.milanoincontra.it/maddalena-baldini-il-lacrimar-degli-alberi/" rel="noopener">Maddalena Baldini</a></h4>
         <p>Giornalista e scrittrice, nata a Pontremoli, vive e lavora a Milano da quasi trent'anni. Laureata in Lettere Moderne con indirizzo in Storia dell'Arte all'Università Cattolica, scrive di enogastronomia e turismo, coordina il magazine online degustaviaggi.it e insegna comunicazione enogastronomica all'Università eCampus. Ha pubblicato <i>Storie di una degustatrice astemia</i> (2018), il romanzo <i>L'estate della pioggia</i> (Armando Editore, 2025), premio speciale al Lord Byron Porto Venere Golfo dei Poeti, e la raccolta tra prosa e poesia <i>Il lacrimar degli alberi</i> (Carte Amaranto, 2026). Nel 2026 ha ricevuto il Premio Eccellenza Donna alla Carriera al «Canto di Dafne».</p>
       </div>
     </article>
@@ -469,7 +509,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/joan-josep-barcelo.jpg" width="400" height="400" alt="Joan Josep Barceló" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3><a href="https://www.wikipoesia.it/wiki/Joan_Josep_Barcel%C3%B3_i_Bau%C3%A7%C3%A0" rel="noopener">Joan Josep Barceló</a></h3>
+        <h4><a href="https://www.wikipoesia.it/wiki/Joan_Josep_Barcel%C3%B3_i_Bau%C3%A7%C3%A0" rel="noopener">Joan Josep Barceló</a></h4>
         <p>Poeta, nato a Palma di Maiorca nel 1953, dove vive. Ha studiato scienze umane e scientifiche nelle università di Barcellona, delle Baleari, di Madrid e di Londra. Scrive in catalano e in italiano, spesso traducendo da sé i propri versi, e ha pubblicato raccolte come <i>Nòmades</i> (2017), <i>Carn crua</i> (2018), <i>Suïcidi màfic</i> (2019), <i>De sang – Di sangue</i> (Il Convivio, 2018) e <i>Grembo</i> (Leonida, 2019). Con <i>Carn crua</i> ha vinto il Premi Bernat Vidal i Tomàs di Santanyí e con <i>Svalbard</i> il Premi Miquel Bauçà di Felanitx; in Italia ha ricevuto, tra gli altri, il primo premio per la poesia al Premio Thrinakìa di Catania. È presidente internazionale del Premio «Il Canto di Dafne».</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Axel Ruske</span>
       </div>
@@ -478,7 +518,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/stefano-boldorini.jpg" width="300" height="300" alt="Stefano Boldorini" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3><a href="https://stefanoboldorini.it/it/biografia/" rel="noopener">Stefano Boldorini</a></h3>
+        <h4><a href="https://stefanoboldorini.it/it/biografia/" rel="noopener">Stefano Boldorini</a></h4>
         <p>Nato a Milano nel 1969, laureato in Economia e Commercio, è stato dirigente d'azienda in Italia e all'estero e dal 2011 è imprenditore nei servizi. Accanto alla professione coltiva poesia, pittura e fotografia. Pubblica con PeQuod, tra gli altri, <i>Il Migliore dei Mondi</i> (2021), <i>Manuale dei sogni rapiti</i> (2023), <i>Lettere dal fronte</i> (2024), proposto al Premio Strega Poesia 2025, e <i>Pezzi bianchi pezzi neri</i> (2026), con cui ha vinto il primo premio alla Via dei Libri di Pontremoli. Nel 2026 ha ricevuto il Premio Eccellenza alla Carriera all'Omaggio a Pasolini.</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © stefanoboldorini.it</span>
       </div>
@@ -487,7 +527,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/gianfranco-bontempi.jpg" width="400" height="400" alt="Gianfranco Bontempi" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3><a href="https://www.premioletterariolordbyrongolfodeipoeti.com/it/chi-siamo.html" rel="noopener">Gianfranco Bontempi</a></h3>
+        <h4><a href="https://www.premioletterariolordbyrongolfodeipoeti.com/it/chi-siamo.html" rel="noopener">Gianfranco Bontempi</a></h4>
         <p>Psicologo e psicoterapeuta, docente di psicologia, direttore socio-sanitario e scrittore. È autore del <i>Manuale per l'esame di Stato di psicologia</i>, aggiornato in più edizioni fino al 2026, e di <i>Caducità. La bellezza nella ferita</i> (2021), una riflessione sul valore di ciò che passa. Nel 2025 ha collaborato a Massa allo spettacolo <i>Le gocce del colibrì</i>, portato al Teatro Guglielmi davanti a oltre duecento studenti per la Giornata del fiocchetto lilla contro i disturbi alimentari. Siede nella giuria del Premio Letterario Internazionale «Lord Byron Porto Venere Golfo dei Poeti», del Premio «Sandomenichino» di Massa e del «Canto di Dafne».</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Stefano Stradini</span>
       </div>
@@ -496,7 +536,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/isabella-garanzini.jpg" width="391" height="391" alt="Isabella Garanzini" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3><a href="https://isabellagaranzini.it/" rel="noopener">Isabella Garanzini</a></h3>
+        <h4><a href="https://isabellagaranzini.it/" rel="noopener">Isabella Garanzini</a></h4>
         <p>Nata a Milano nel 1995, è psicologa, formatrice, scrittrice e poetessa. Laureata in Psicologia all'Università Cattolica di Milano, con un master in giornalismo alla RCS Academy del Corriere della Sera, oggi esercita come psicologa, insegna Psicologia pratica e organizza eventi sul legame tra arte, letteratura e salute mentale. Nel 2025 ha pubblicato la silloge <i>Amigdala, aurore e radici</i> (Edizioni La Gru), un viaggio nell'inconscio. Ha vinto il primo premio all'«Ossi di Seppia» 2025 con la poesia inedita <i>Notte fonda</i>, al Premio Letterario Casentino 2025 per la narrativa inedita e al Premio Kanaga 2026 per la saggistica. Nel 2026 ha ricevuto una menzione d'onore al Premio Lorenzo Montano di Anterem Edizioni con la silloge inedita <i>Piccola Ombra e il Dasein</i> ed è stata finalista al Premio Internazionale Léopold Sédar Senghor.</p>
       </div>
     </article>
@@ -504,7 +544,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/mauro-montacchiesi.jpg" width="300" height="300" alt="Mauro Montacchiesi" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3><a href="https://www.accademia-asf.it/snc_premi_speciali_bio.php?id_socio=124" rel="noopener">Mauro Montacchiesi</a></h3>
+        <h4><a href="https://www.accademia-asf.it/snc_premi_speciali_bio.php?id_socio=124" rel="noopener">Mauro Montacchiesi</a></h4>
         <p>Poeta, scrittore, saggista e recensore, nato a Roma nel 1956. Ha iniziato a scrivere nel 2007, in italiano e anche in romanesco, e da allora ha pubblicato circa novanta libri, che traduce lui stesso in spagnolo, francese, inglese e tedesco. Tra le prime opere ci sono <i>È la voce del cuore</i> (Montedit, 2008), <i>Il diorama del mio labirinto</i> (Carta e Penna, 2008), <i>Quando l'anima parla</i> (Aletti, 2009), <i>Tetralogia</i> (Stravagario, 2009), <i>Labirintismo</i> e <i>L'Oasi</i> (2010), <i>Opus de Hominibus</i> e <i>Venere luminosa</i> (2011), fino alla raccolta di saggi <i>De Arte Atque Litteris</i>. Ha ottenuto la medaglia di bronzo al Premio Firenze per <i>Labirintismo</i>, la Grande Medaglia Aurea al Premio Internazionale «Villa Bernocchi», la Targa al Premio «Montefiore» e il Premio alla Carriera al Premio Nazionale «Città di San Giorgio a Cremano»; in tutto ha ricevuto sedici premi alla carriera. È presidente o membro di numerose giurie. È accademico ad honorem dell'Accademia delle Arti e delle Scienze Filosofiche di Bari, membro onorario dell'Accademia Giuseppe Gioachino Belli di Roma, ordinario dell'Accademia Tiberina e accademico delle Accademie Internazionali «Giacomo Leopardi», «Il Convivio» e «Francesco Petrarca». Suoi testi compaiono nell'<i>Atlante Letterario Italiano</i> e in diverse enciclopedie e antologie di poeti contemporanei.</p>
       </div>
     </article>
@@ -512,26 +552,36 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/marco-profili.jpg" width="300" height="300" alt="Marco Profili" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Giuria</span>
-        <h3>Marco Profili</h3>
+        <h4>Marco Profili</h4>
         <p>Voce storica delle radio della Lunigiana, è al microfono dal 1978, da Radio Onda Val Taverone a Radio Elle e Radio A. Presiede la Pro Loco Città di Aulla fin dalla sua nascita, nel 2020, e con essa organizza la Notte Bianca, il Festival della Rosa e molti altri appuntamenti della città. Con Marina Pratici ha ideato il Premio «Centurione» di Aulla, di cui è presidente, dedicato alla scrittura e, dalla seconda edizione, anche alle arti e ai mestieri della Lunigiana storica. È la voce delle cerimonie di molti premi del territorio: conduce, insieme alla Gaia Greco, le premiazioni del «Canto di Dafne», del «Juan Montalvo» e del Premio Città di Pontremoli «La Via dei Libri».</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Sara Chiara Strenta</span>
       </div>
     </article>
+    </div>
+  </div>
+  <div class="group" id="gruppo-segreteria">
+    <h3 class="group-t">Segreteria</h3>
+    <div class="profiles">
     <article class="profile" id="gaia-greco">
       <img src="foto/gaia-greco.jpg" width="300" height="300" alt="Gaia Greco" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Direzione segreteria</span>
-        <h3>Gaia Greco</h3>
+        <h4>Gaia Greco</h4>
         <p>Di Carrara, rinomata operatrice culturale da oltre 15 anni, è figura chiave nel mondo dei premi letterari internazionali. Con un ricco background nella gestione culturale, ricopre la carica di Vicepresidente dell'International Academy e possiede una Laurea Honoris Causa in Scienze Sociali e Umanistiche. È Direttrice della Segreteria di diversi prestigiosi premi letterari internazionali, tra cui «Cygnus Aureus», «Il Canto di Dafne», il Premio letterario «Omaggio a Pasolini», «Le Nove Muse» Premio Intercontinentale di Arte Letteraria e il Premio «Juan Montalvo». Ha seguito per due anni la segreteria e l'organizzazione del Premio «La Via dei Libri – Città di Pontremoli». È inoltre Direttrice artistica del Premio Internazionale di Arte Letteraria «Premio Centurione» e Presidente di Giuria del premio letterario dedicato alle scuole «POESIAmo».</p>
         <p>Co-fondatrice di Costellazione Libri e Presidente dell'Associazione Culturalmente Toscana e Dintorni, ha accumulato una vasta competenza attraverso l'organizzazione e la conduzione di eventi culturali, tra cui l'Olympus Rassegna di Arte Letteraria, dove svolge anche le funzioni di co-organizzatrice, coordinatrice e conduttrice. La sua leadership va dal Cygnus Aureus Premio Internazionale di Arte Letteraria al Women for Culture and for Peace International Award 2021, di cui ha gestito la segreteria. È inoltre membro del consiglio direttivo del Premio letterario Sandomenichino e amministratrice e co-organizzatrice di Symposium. Conduce le cerimonie di premiazione insieme a Marco Profili.</p>
         <p>È Senatore Onorario della International Academy of Rome «per i suoi straordinari risultati professionali, culturali, artistici e civici e per il suo contributo alla diffusione dei valori umanistici e del dialogo internazionale». Al Premio Letterario Nazionale «Scriviamo Insieme», VIII edizione «I Libri dell'Anno 2026», ha ricevuto il Premio alla Cultura. Il 28 aprile 2026 ha ricevuto dal Presidente della International Academy of Rome, Mauro Montacchiesi, il Premio alla Carriera per il suo eccezionale impegno professionale e per il notevole contributo alla diffusione della cultura nel mondo.</p>
       </div>
     </article>
+    </div>
+  </div>
+  <div class="group" id="gruppo-direzione-artistica">
+    <h3 class="group-t">Direzione artistica</h3>
+    <div class="profiles">
     <article class="profile" id="elisabetta-agresti">
       <img src="foto/elisabetta-agresti.jpg" width="300" height="300" alt="Elisabetta Agresti" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Direzione artistica</span>
-        <h3>Elisabetta Agresti</h3>
+        <h4>Elisabetta Agresti</h4>
         <p>Ha studiato all'Accademia di Belle Arti di Carrara. Fa parte, con Claudia Casadei e Filippo Papa, della direzione artistica dei premi ideati da Marina Pratici: l'«Omaggio a Pasolini» di Roma e Parigi, il «Canto di Dafne» e il «Juan Montalvo» di Carrara. Nel 2026 è stata giurata per le arti visive della prima edizione del Premio Internazionale «Colosseum», il cui presidente fondatore, Mauro Montacchiesi, le ha conferito di propria iniziativa l'International Award for Culture.</p>
       </div>
     </article>
@@ -539,7 +589,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/giampiero-campese.jpg" width="300" height="300" alt="Giampiero Campese" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Direzione artistica</span>
-        <h3>Giampiero Campese</h3>
+        <h4>Giampiero Campese</h4>
         <p>Cantante lirico, accompagna con la sua voce le cerimonie di premiazione dei premi ideati da Marina Pratici. Nel luglio 2025 è stato ospite speciale della serata finale del Premio Città di Pontremoli «La Via dei Libri», in piazza della Repubblica, insieme alla Corale Santa Cecilia e al violinista Claudio Galazzo. Nel 2026 ha curato i contributi musicali dell'«Omaggio a Pasolini», sia alla cerimonia di aprile a Roma sia a quella di ottobre a Parigi, a Montmartre.</p>
       </div>
     </article>
@@ -547,7 +597,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/claudia-casadei.jpg" width="300" height="300" alt="Claudia Casadei" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Direzione artistica</span>
-        <h3>Claudia Casadei</h3>
+        <h4>Claudia Casadei</h4>
         <p>Nata ad Ancona nel 1964, è stata insegnante di inglese nella scuola primaria, paroliera e ideatrice di progetti televisivi e pubblicitari, e ha fondato «La Scatola Magica», centro multidisciplinare per bambini nelle Marche. Scrittrice di fantasy e steampunk, ha esordito nel 2018 con <i>Maik – Iridi di fuoco</i> (Edizioni Helicon), presentato al Salone del Libro di Torino e al Pisa Book Festival, primo volume di una trilogia proseguita con <i>Maik – La caccia è aperta</i> e conclusa nel 2022 con <i>Maik – Gli eredi dell'Universo</i>. Il suo libro più recente è <i>Emma Haast – Il risveglio del Grande Predatore</i>, primo di una dilogia. Nel 2026 <i>Maik – Iridi di fuoco</i> è stato selezionato per Casa Sanremo, durante il Festival. Dal 2023 cura la direzione artistica dell'«Omaggio a Pasolini», del «Canto di Dafne» e del «Juan Montalvo», ed è giurata della sezione Poesia del Premio Letterario Nazionale ASI Cultura – Casa Sanremo Writers 2027.</p>
       </div>
     </article>
@@ -555,15 +605,20 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/filippo-papa.jpg" width="300" height="300" alt="Filippo Papa" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Direzione artistica</span>
-        <h3><a href="https://www.filippopapa.com/" rel="noopener">Filippo Papa</a></h3>
+        <h4><a href="https://www.filippopapa.com/" rel="noopener">Filippo Papa</a></h4>
         <p>Nato a Leonforte, in provincia di Enna, nel 1986, è performer rituale e artista visivo. Si è diplomato in Graphic Design all'Accademia di Belle Arti di Catania, dove ha esordito nel 2012 con la mostra personale <i>Treanime</i> a Palazzo Platamone; nello stesso anno una sua fotografia è stata scelta tra le migliori al mondo sul portale di Vogue. Da allora ha realizzato oltre trenta mostre personali e altrettanti progetti di performance dal vivo. Nel 2026 è uscito il libro <i>Il Rito dell'Amore – Corpo, atto e materia nell'arte contemporanea di Filippo Papa</i> (Edizioni Setteponti), con prefazione di Paolo Giansiracusa, presentato a Villa Schiff Giorgini di Montignoso con la mostra <i>I Segni del Rito</i>. Lo stesso anno il suo International Performance Art Tour ha toccato Carrara, con <i>Materia Nascente</i> al festival C/ART, la Casa Museo Federico García Lorca vicino a Granada, con <i>Lorca – La palabra hecha sangre</i>, il Teatro Guglielmi di Massa per il Premio Sandomenichino, con <i>Nacque al mondo un sole</i>, e Parigi, con <i>Actus Aureus II</i>. Fa parte della direzione artistica dell'«Omaggio a Pasolini».</p>
       </div>
     </article>
+    </div>
+  </div>
+  <div class="group" id="gruppo-promozione">
+    <h3 class="group-t">Promozione e informazione</h3>
+    <div class="profiles">
     <article class="profile" id="francesca-parrilla-campese">
       <img src="foto/francesca-parrilla-campese.jpg" width="300" height="300" alt="Francesca Parrilla Campese" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Promozione e informazione</span>
-        <h3><a href="https://francescaparrilla.news.blog/" rel="noopener">Francesca Parrilla Campese</a></h3>
+        <h4><a href="https://francescaparrilla.news.blog/" rel="noopener">Francesca Parrilla Campese</a></h4>
         <p>Di Alessandria, fotografa e blogger, cura la promozione e la comunicazione del premio ed è responsabile della fotografia delle cerimonie dei premi ideati da Marina Pratici, come l'«Omaggio a Pasolini» di Roma e Parigi. Sul suo blog racconta gli appuntamenti culturali di Alessandria e dintorni, e collabora con l'Associazione Culturale Libera Mente – Laboratorio di Idee, di cui documenta mostre, presentazioni di libri e incontri.</p>
       </div>
     </article>
@@ -571,16 +626,21 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/edoardo-sisti.jpg" width="300" height="300" alt="Edoardo Sisti" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Promozione e informazione</span>
-        <h3>Edoardo Sisti</h3>
+        <h4>Edoardo Sisti</h4>
         <p>Dottore agronomo, iscritto all'Ordine dei Dottori Agronomi e Forestali di Pisa, Lucca e Massa Carrara, è funzionario della Regione Toscana nella Direzione Agricoltura e Sviluppo Rurale. È membro del direttivo del Premio Letterario «Sandomenichino» di Massa, giunto nel 2026 alla 67ª edizione. Per i premi ideati da Marina Pratici cura la promozione e la logistica delle cerimonie, come quella del «Canto di Dafne» 2026 a Carrara.</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Premio Letterario Sandomenichino</span>
       </div>
     </article>
+    </div>
+  </div>
+  <div class="group" id="gruppo-logistica">
+    <h3 class="group-t">Logistica</h3>
+    <div class="profiles">
     <article class="profile" id="alessandra-casciari">
       <img src="foto/alessandra-casciari.jpg" width="300" height="300" alt="Alessandra Casciari" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Logistica</span>
-        <h3>Alessandra Casciari</h3>
+        <h4>Alessandra Casciari</h4>
         <p>Della Spezia, collabora come assistente alla materia al Polo Universitario «Marconi» della Spezia, sede dell'Università di Genova, ed è attiva nel Tribunale per i diritti del malato. Con Silvia Prota è responsabile della logistica dei premi ideati da Marina Pratici, dal «Canto di Dafne» al «Juan Montalvo» di Carrara, e mette a disposizione le sue competenze per la buona riuscita di ogni cerimonia.</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Premio «Il Canto di Dafne»</span>
       </div>
@@ -589,7 +649,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/donatella-gabrielli-lagomarsini.jpg" width="300" height="300" alt="Donatella Gabrielli Lagomarsini" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Logistica</span>
-        <h3><a href="https://www.associazioneartemisia-ms.com/" rel="noopener">Donatella Gabrielli Lagomarsini</a></h3>
+        <h4><a href="https://www.associazioneartemisia-ms.com/" rel="noopener">Donatella Gabrielli Lagomarsini</a></h4>
         <p>Pittrice, originaria di Sarzana, presiede l'Associazione Culturale Artemisia di Massa, che ha contribuito a fondare. Con l'associazione cura mostre collettive, presentazioni di libri e incontri tra arte e poesia, come «Sulla coda della cometa» (2025) e «Vite, Segni e Parole» a Villa Schiff Giorgini di Montignoso (2026), dove è stato presentato un libro a cura di Marina Pratici e Gaia Greco. Le sue opere sono state esposte anche in mostre personali, come quella di Seravezza nel 2017.</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Associazione Culturale Artemisia</span>
       </div>
@@ -598,33 +658,12 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <img src="foto/silvia-prota.jpg" width="300" height="300" alt="Silvia Prota" loading="lazy">
       <div style="display:grid;gap:6px;min-width:0">
         <span class="r">Logistica</span>
-        <h3>Silvia Prota</h3>
+        <h4>Silvia Prota</h4>
         <p>È responsabile della segreteria del Premio «Centurione» di Aulla, al fianco del presidente Marco Profili e della presidente di giuria Marina Pratici. Con Alessandra Casciari cura la logistica dei premi ideati da Marina Pratici, come il «Canto di Dafne», il «Juan Montalvo» e il Premio «Neruda».</p>
         <span style="font-family:var(--ui);font-size:.75rem;color:var(--fg-2)">Foto © Premio «Il Canto di Dafne»</span>
       </div>
     </article>
-  </div>
-  <div class="board">
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#patrizio-avella">Patrizio Avella</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#maddalena-baldini">Maddalena Baldini</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#joan-josep-barcelo">Joan Josep Barceló</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#stefano-boldorini">Stefano Boldorini</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#gianfranco-bontempi">Gianfranco Bontempi</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#isabella-garanzini">Isabella Garanzini</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#mauro-montacchiesi">Mauro Montacchiesi</a></span></div>
-    <div class="role"><span class="r">Giuria</span><span class="n"><a href="#marco-profili">Marco Profili</a></span></div>
-  </div>
-  <div class="board">
-    <div class="role"><span class="r">Direzione segreteria</span><span class="n"><a href="#gaia-greco">Gaia Greco</a></span></div>
-    <div class="role"><span class="r">Direzione artistica</span><span class="n"><a href="#elisabetta-agresti">Elisabetta Agresti</a></span></div>
-    <div class="role"><span class="r">Direzione artistica</span><span class="n"><a href="#giampiero-campese">Giampiero Campese</a></span></div>
-    <div class="role"><span class="r">Direzione artistica</span><span class="n"><a href="#claudia-casadei">Claudia Casadei</a></span></div>
-    <div class="role"><span class="r">Direzione artistica</span><span class="n"><a href="#filippo-papa">Filippo Papa</a></span></div>
-    <div class="role"><span class="r">Promozione e informazione</span><span class="n"><a href="#francesca-parrilla-campese">Francesca Parrilla Campese</a></span></div>
-    <div class="role"><span class="r">Promozione e informazione</span><span class="n"><a href="#edoardo-sisti">Edoardo Sisti</a></span></div>
-    <div class="role"><span class="r">Logistica</span><span class="n"><a href="#alessandra-casciari">Alessandra Casciari</a></span></div>
-    <div class="role"><span class="r">Logistica</span><span class="n"><a href="#donatella-gabrielli-lagomarsini">Donatella Gabrielli Lagomarsini</a></span></div>
-    <div class="role"><span class="r">Logistica</span><span class="n"><a href="#silvia-prota">Silvia Prota</a></span></div>
+    </div>
   </div>
   <div style="display:grid;gap:12px">
     <p class="ui muted">Organizza l'Associazione «Culturalmente Toscana e Dintorni», con il patrocinio richiesto del Comune di Parma, in collaborazione con:</p>
