@@ -115,7 +115,10 @@ section.alt{background:var(--bg-2)}
 .src .what{font-family:var(--ui);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--fg-2)}
 .src .myth{font-style:italic;color:var(--fg-2);font-size:1rem;border-top:1px solid var(--rule);padding-top:10px}
 .specials{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
-.special{display:grid;gap:4px;padding-left:16px;border-left:2px solid var(--gilt)}
+.special{display:grid;gap:4px;align-content:start;padding-left:16px;border-left:2px solid var(--gilt)}
+.special .verso{margin:10px 0 0}
+.special .verso blockquote{margin:0;font-family:var(--display);font-size:1.25rem;line-height:1.35;font-style:italic}
+.special .verso figcaption{margin-top:6px;font-family:var(--inscr);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gilt)}
 
 /* come partecipare */
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;counter-reset:s}
@@ -373,7 +376,7 @@ footer .wrap{padding-block:28px;display:flex;flex-wrap:wrap;justify-content:spac
       <p class="myth">La sorgente nata da un colpo di zoccolo di Pegaso.</p></article>
   </div>
   <div class="specials">
-    <div class="special"><span class="eyebrow">Premio Giovani Autori</span><h3>In memoria di Gabriele Galloni</h3><p class="muted">Per gli autori sotto i diciotto anni, che indicano la data di nascita nella scheda.</p></div>
+    <div class="special"><span class="eyebrow">Premio Giovani Autori</span><h3>In memoria di Gabriele Galloni</h3><p class="muted">Per gli autori sotto i diciotto anni, che indicano la data di nascita nella scheda.</p><p>Amiamo molto la lirica di Gabriele Galloni (1995-2020), una delle voci più intense della poesia italiana contemporanea: per questo il premio dei più giovani porta il suo nome.</p><figure class="verso"><blockquote>I morti continuano a porsi<br>le stesse domande dei vivi</blockquote><figcaption>Gabriele Galloni, da «In che luce cadranno» (RP Libri, 2018)</figcaption></figure></div>
     <div class="special"><span class="eyebrow">Premio Speciale Scuole</span><h3>In memoria dell'insegnante Laura Lazzerini</h3><p class="muted">Per le classi e gli istituti scolastici. Modalità e contatti presso la segreteria.</p></div>
   </div>
   <p class="note">Le opere possono aver già ottenuto riconoscimenti in altri premi, purché l'autore ne detenga i diritti. A discrezione della giuria sono conferiti anche Premi Speciali, Premi alla Carriera e Premi alla Cultura. Ai premiati vanno targhe e diplomi personalizzati.</p>
